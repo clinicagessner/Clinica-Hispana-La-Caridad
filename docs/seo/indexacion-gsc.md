@@ -10,11 +10,11 @@ La misma cuenta ve además un dominio antiguo sin verificar, `sc-domain:clinical
 Proceso: **Inspección de URLs** → pegar la URL completa → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-28; URL Inspection API, datos ANTIGUOS del 2026-11-27: antiguos (2026-11-27): --sin-fetch):** 62 de 112 URLs del sitemap indexadas · 50 sin indexar (24 descubierta sin indexar · 15 desconocida · 11 rastreada sin indexar).
+**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-27: antiguos (2026-11-27): --sin-fetch):** 62 de 112 URLs del sitemap indexadas · 50 sin indexar (24 descubierta sin indexar · 15 desconocida · 11 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 1 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 17 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 1 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 21 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-25 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-11-29).
+21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-11-30).
 <!-- /tandas:auto -->
 
 ## Tanda 94 — cambios del 2026-11-27 (análisis diario: post civil surgeon (inmigración cerca de mí) y reseñas 509)
@@ -24,17 +24,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-09-18 · desconocida · pedida 2026-11-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/services/suturas-heridas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 
-## Tanda 97 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026
-- [ ] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/en  — cambiada 2026-11-27
-- [ ] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-11-25
-- [ ] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-11-25
+## Tanda 97 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-11-25
+- [x] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-11-25
 
 ## Tanda 98
 
@@ -59,6 +60,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-09-18 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-09 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-09-18 · desconocida · pedida 2026-11-14 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-14 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
+
+## Tanda 100
+
+- [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -110,6 +118,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-11-21 | 9 | Tanda 83 |
 | 2026-11-24 | 10 | Tanda 87 |
 | 2026-11-26 | 10 | Tanda 88 |
+| 2026-11-29 | 10 | Tanda 97 |
 
 ## Historial (tandas pedidas)
 
