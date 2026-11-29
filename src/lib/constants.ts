@@ -43,6 +43,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   instagram: "https://www.instagram.com/clinicalacaridadhouston",
   youtube: "https://www.youtube.com/@ClinicaLaCaridad",
   x: "https://x.com/ClinicLaCaridad",
+  linkedin: "https://www.linkedin.com/company/clinica-la-caridad-houston/",
   tiktok: "https://www.tiktok.com/@clinica.la.caridad",
   pinterest: "https://www.pinterest.com/clinicalacaridad/",
   nextdoor: "https://nextdoor.com/page/clinica-la-caridad-houston-tx/",
