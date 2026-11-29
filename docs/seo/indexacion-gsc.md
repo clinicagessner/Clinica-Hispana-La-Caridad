@@ -14,7 +14,7 @@ Proceso: **Inspección de URLs** → pegar la URL completa → **Solicitar index
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 1 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 21 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-11-30).
+25 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-11-30).
 <!-- /tandas:auto -->
 
 ## Tanda 94 — cambios del 2026-11-27 (análisis diario: post civil surgeon (inmigración cerca de mí) y reseñas 509)
@@ -24,20 +24,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-09-18 · desconocida · pedida 2026-11-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/services/suturas-heridas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 
-## Tanda 97 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+## Tanda 101 — cambios del 2026-11-29 (LinkedIn de empresa en el pie)
 
-- [x] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/en  — cambiada 2026-11-27
-- [x] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-11-25
-- [x] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-11-25
+- [ ] https://www.chlacaridad.com  — cambiada 2026-11-29
+- [ ] https://www.chlacaridad.com/en  — cambiada 2026-11-29
 
-## Tanda 98
+## Tanda 102
 
 - [ ] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.chlacaridad.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-09-18 · rastreada 2026-11-19 · rastreada sin indexar · pedida 2026-10-05 · 51 impr.
@@ -50,7 +42,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/en/services/electrocardiograma  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-09 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-09 · 0 impr.
 
-## Tanda 99
+## Tanda 103
 
 - [ ] https://www.chlacaridad.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-18 · rastreada 2026-11-19 · rastreada sin indexar · pedida 2026-11-09 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-09 · 0 impr.
@@ -63,7 +55,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 
-## Tanda 100
+## Tanda 104
 
 - [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
@@ -569,3 +561,16 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 - [x] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-11-23
 - [x] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 - [x] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-09-18 · desconocida · pedida 2026-11-08 · 0 impr.
+
+## Tanda 97 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/en  — cambiada 2026-11-27
+- [x] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-11-25
+- [x] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-11-25
