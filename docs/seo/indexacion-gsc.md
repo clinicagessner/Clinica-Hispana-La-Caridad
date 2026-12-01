@@ -30,13 +30,33 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-16 · 0 impr.
 - [ ] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-16 · 0 impr.
 
+## Tanda 105 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-01
+
+## Tanda 106 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.chlacaridad.com/services/alergias  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-12-01
+
+## Tanda 107 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-12-01
+- [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-01
+
 ## Tanda 102
 
-- [ ] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-09-18 · desconocida · pedida 2026-11-16 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-16 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-09-18 · desconocida · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-09 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/examenes-sangre  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-09 · 8 impr.
 
 ## Tanda 103
