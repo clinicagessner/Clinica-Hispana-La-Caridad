@@ -20,6 +20,7 @@ relatedServices:
   - "salud-hombre"
   - "examenes-sangre"
   - "condiciones-cronicas"
+  - "enfermedades-transmision-sexual"
 ---
 
 # Chequeo Preventivo para Hombres en Houston: Guía por Edad

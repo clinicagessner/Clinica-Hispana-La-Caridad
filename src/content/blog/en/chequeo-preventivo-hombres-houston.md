@@ -20,6 +20,7 @@ relatedServices:
   - "salud-hombre"
   - "examenes-sangre"
   - "condiciones-cronicas"
+  - "enfermedades-transmision-sexual"
 ---
 
 # Preventive Check-ups for Men in Houston: A Guide by Age
