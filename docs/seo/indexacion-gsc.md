@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 20 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-01).
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-11-27 (análisis diario: post civil surgeon (inmigración cerca de mí) y reseñas 509)  📨 ENVIADA 30/11/2026
+## Tanda 94 — cambios del 2026-11-27 (análisis diario: post civil surgeon (inmigración cerca de mí) y reseñas 509)  📨 ENVIADA 30/11/2026  ✅ PEDIDA 01/12/2026
 
-- [ ] https://www.chlacaridad.com/services/prueba-embarazo  — cambiada 2026-09-18 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/prueba-strep  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-09-18 · desconocida · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/suturas-heridas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.chlacaridad.com  — cambiada 2026-11-29
-- [ ] https://www.chlacaridad.com/en  — cambiada 2026-11-29
-- [ ] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-11-23 · desconocida · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-09-18 · rastreada 2026-11-19 · rastreada sin indexar · pedida 2026-10-05 · 141 impr.
-- [ ] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-16 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-16 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-embarazo  — cambiada 2026-09-18 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-strep  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-09-18 · desconocida · pedida 2026-11-08 · 0 impr.
+- [x] https://www.chlacaridad.com/services/suturas-heridas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
+- [x] https://www.chlacaridad.com  — cambiada 2026-11-29
+- [x] https://www.chlacaridad.com/en  — cambiada 2026-11-29
+- [x] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-11-23 · desconocida · pedida 2026-11-21 · 0 impr.
+- [x] https://www.chlacaridad.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-09-18 · rastreada 2026-11-19 · rastreada sin indexar · pedida 2026-10-05 · 141 impr.
+- [x] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-16 · 0 impr.
+- [x] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-16 · 0 impr.
 
 ## Tanda 105 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
 
@@ -134,6 +134,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-11-24 | 10 | Tanda 87 |
 | 2026-11-26 | 10 | Tanda 88 |
 | 2026-11-29 | 10 | Tanda 97 |
+| 2026-12-01 | 10 | Tanda 94 |
 
 ## Historial (tandas pedidas)
 
