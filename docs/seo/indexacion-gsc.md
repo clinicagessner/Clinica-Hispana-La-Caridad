@@ -33,6 +33,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 111 — cambios del 2026-12-02 (ETS enlaza al chequeo preventivo de hombres)  📨 ENVIADA 02/12/2026
 
+- [ ] https://www.chlacaridad.com/blog/cansancio-azucar-tiroides-anemia-analisis-sangre  — cambiada 2026-12-02 (post del blog semanal)
+- [ ] https://www.chlacaridad.com/en/blog/cansancio-azucar-tiroides-anemia-analisis-sangre  — cambiada 2026-12-02 (post del blog semanal)
 - [ ] https://www.chlacaridad.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
 - [ ] https://www.chlacaridad.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
 - [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-01
@@ -41,8 +43,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-12-01
 - [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
 - [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-01
+
+## Tanda 115 — cambios del 2026-12-02 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-02
+- [ ] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-02
 
 ## Tanda 112
 
