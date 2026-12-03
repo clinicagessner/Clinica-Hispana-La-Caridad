@@ -31,18 +31,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-12-01
 - [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-01
 
-## Tanda 111 — cambios del 2026-12-02 (ETS enlaza al chequeo preventivo de hombres)  📨 ENVIADA 03/12/2026
+## Tanda 111 — cambios del 2026-12-02 (ETS enlaza al chequeo preventivo de hombres)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.chlacaridad.com/blog/cansancio-azucar-tiroides-anemia-analisis-sangre  — cambiada 2026-12-02 (post del blog semanal)
-- [ ] https://www.chlacaridad.com/en/blog/cansancio-azucar-tiroides-anemia-analisis-sangre  — cambiada 2026-12-02 (post del blog semanal)
-- [ ] https://www.chlacaridad.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
-- [ ] https://www.chlacaridad.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
-- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/blog/cansancio-azucar-tiroides-anemia-analisis-sangre  — cambiada 2026-12-02 (post del blog semanal)
+- [x] https://www.chlacaridad.com/en/blog/cansancio-azucar-tiroides-anemia-analisis-sangre  — cambiada 2026-12-02 (post del blog semanal)
+- [x] https://www.chlacaridad.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
+- [x] https://www.chlacaridad.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-02
+- [x] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-01
 
 ## Tanda 115 — cambios del 2026-12-02 (devueltas de la tanda de hoy por el post del blog semanal)
 
@@ -134,6 +134,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-11-26 | 10 | Tanda 88 |
 | 2026-11-29 | 10 | Tanda 97 |
 | 2026-12-01 | 10 | Tanda 94 |
+| 2026-12-03 | 10 | Tanda 111 |
 
 ## Historial (tandas pedidas)
 
