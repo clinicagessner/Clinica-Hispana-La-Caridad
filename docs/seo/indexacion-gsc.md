@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
 <!-- /tandas:auto -->
 
-## Tanda 106 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 04/12/2026
+## Tanda 106 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.chlacaridad.com/services/alergias  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-01
-- [ ] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-02
-- [ ] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-02
+- [x] https://www.chlacaridad.com/services/alergias  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-01
+- [x] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-02
+- [x] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-02
 
 ## Tanda 116
 
@@ -116,6 +116,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-11-29 | 10 | Tanda 97 |
 | 2026-12-01 | 10 | Tanda 94 |
 | 2026-12-03 | 10 | Tanda 111 |
+| 2026-12-04 | 10 | Tanda 106 |
 
 ## Historial (tandas pedidas)
 
