@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 30 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 112  📨 ENVIADA 06/12/2026
+## Tanda 112  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.chlacaridad.com/blog/chequeo-preventivo-hombres-houston  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-10-05 · 57 impr.
-- [ ] https://www.chlacaridad.com/en/blog/chequeo-preventivo-hombres-houston  — cambiada 2026-12-01 · rastreada 2026-10-22 · indexada · pedida 2026-10-21 · 9 impr.
-- [ ] https://www.chlacaridad.com/en/services/examenes-sangre  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-09 · 8 impr.
-- [ ] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-11-05 · rastreada 2026-11-01 · rastreada sin indexar · pedida 2026-11-06 · 1 impr.
-- [ ] https://www.chlacaridad.com/en/services  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/anticonceptivos  — cambiada 2026-09-18 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-11-09 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/cirugias-menores  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-11-03 · rastreada 2026-08-03 · rastreada sin indexar · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/curacion-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-11 · 0 impr.
+- [x] https://www.chlacaridad.com/blog/chequeo-preventivo-hombres-houston  — cambiada 2026-12-01 · rastreada 2026-11-23 · indexada · pedida 2026-10-05 · 57 impr.
+- [x] https://www.chlacaridad.com/en/blog/chequeo-preventivo-hombres-houston  — cambiada 2026-12-01 · rastreada 2026-10-22 · indexada · pedida 2026-10-21 · 9 impr.
+- [x] https://www.chlacaridad.com/en/services/examenes-sangre  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-09 · 8 impr.
+- [x] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-11-05 · rastreada 2026-11-01 · rastreada sin indexar · pedida 2026-11-06 · 1 impr.
+- [x] https://www.chlacaridad.com/en/services  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/anticonceptivos  — cambiada 2026-09-18 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-11-09 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/cirugias-menores  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-11 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-11-03 · rastreada 2026-08-03 · rastreada sin indexar · pedida 2026-11-17 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/curacion-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-11 · 0 impr.
 
 ## Tanda 113
 
@@ -105,6 +105,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-01 | 10 | Tanda 94 |
 | 2026-12-03 | 10 | Tanda 111 |
 | 2026-12-04 | 10 | Tanda 106 |
+| 2026-12-06 | 10 | Tanda 112 |
 
 ## Historial (tandas pedidas)
 
