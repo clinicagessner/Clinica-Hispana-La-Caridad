@@ -17,18 +17,25 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 34 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
 <!-- /tandas:auto -->
 
-## Tanda 113  📨 ENVIADA 08/12/2026
+## Tanda 115 — cambios del 2026-12-09 (devueltas por error de GSC el 08/12)
 
-- [ ] https://www.chlacaridad.com/en/services/drenaje-abscesos  — cambiada 2026-09-18 · desconocida · pedida 2026-11-16 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/electrocardiograma  — cambiada 2026-09-18 · desconocida · pedida 2026-11-09 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-18 · desconocida · pedida 2026-11-09 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-09 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/examen-heces  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-09-18 · desconocida · pedida 2026-11-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-09-18 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-09 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-09-18 · desconocida · pedida 2026-11-14 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-12-09
+- [ ] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-12-09
+- [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-12-09
+- [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-09
+
+## Tanda 113  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
+
+- [x] https://www.chlacaridad.com/en/services/drenaje-abscesos  — cambiada 2026-09-18 · desconocida · pedida 2026-11-16 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/electrocardiograma  — cambiada 2026-09-18 · desconocida · pedida 2026-11-09 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-18 · desconocida · pedida 2026-11-09 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-09 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/examen-heces  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-14 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-09-18 · desconocida · pedida 2026-11-14 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-11-17 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-09-18 · rastreada 2026-06-19 · rastreada sin indexar · pedida 2026-11-09 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-09-18 · desconocida · pedida 2026-11-14 · 0 impr.
 
 ## Tanda 114
 
@@ -94,6 +101,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-03 | 10 | Tanda 111 |
 | 2026-12-04 | 10 | Tanda 106 |
 | 2026-12-06 | 10 | Tanda 112 |
+| 2026-12-08 | 10 | Tanda 113 |
 
 ## Historial (tandas pedidas)
 
