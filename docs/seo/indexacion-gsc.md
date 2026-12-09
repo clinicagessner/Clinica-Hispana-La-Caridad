@@ -41,6 +41,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-10
 
+## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)
+
+- [ ] https://www.chlacaridad.com  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/walk-in  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/services  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/en/services  — cambiada 2026-12-10
+
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
 ## Cómo retomar
