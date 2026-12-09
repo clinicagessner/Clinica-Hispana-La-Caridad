@@ -17,23 +17,29 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 40 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-10).
 <!-- /tandas:auto -->
 
-## Tanda 115 — cambios del 2026-12-09 (devueltas por error de GSC el 08/12)  📨 ENVIADA 09/12/2026
+## Tanda 115 — cambios del 2026-12-09 (devueltas por error de GSC el 08/12)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
 
-- [ ] https://www.chlacaridad.com/blog/prueba-tuberculosis-fecha-limite-brazo-bcg  — cambiada 2026-12-09 (post nuevo del blog semanal)
-- [ ] https://www.chlacaridad.com/en/blog/prueba-tuberculosis-fecha-limite-brazo-bcg  — cambiada 2026-12-09 (post nuevo del blog semanal)
-- [ ] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-12-09
-- [ ] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-12-09
-- [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-12-09
-- [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-09
-- [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
+- [x] https://www.chlacaridad.com/blog/prueba-tuberculosis-fecha-limite-brazo-bcg  — cambiada 2026-12-09 (post nuevo del blog semanal)
+- [x] https://www.chlacaridad.com/en/blog/prueba-tuberculosis-fecha-limite-brazo-bcg  — cambiada 2026-12-09 (post nuevo del blog semanal)
+- [x] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-12-09
+- [x] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-12-09
+- [x] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-12-09
+- [x] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-09
+- [x] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-14 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-15 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 
 ## Tanda 116 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)
 
 - [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-12-09
 - [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-12-09
+
+## Tanda 117 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)
+
+- [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-12-10
+- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-10
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -91,6 +97,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-04 | 10 | Tanda 106 |
 | 2026-12-06 | 10 | Tanda 112 |
 | 2026-12-08 | 10 | Tanda 113 |
+| 2026-12-09 | 10 | Tanda 115 |
 
 ## Historial (tandas pedidas)
 
