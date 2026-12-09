@@ -35,7 +35,7 @@ const COPY = {
       { name: "Manejo de diabetes, presión y colesterol", slug: "condiciones-cronicas" },
     ],
     servicesNote:
-      "Algunos exámenes especializados (como el examen de inmigración I-693) recomendamos coordinarlos con anticipación llamando.",
+      "Algunos exámenes especializados (como el examen de inmigración I-693, temporalmente pausado hasta nuevo aviso) recomendamos coordinarlos con anticipación llamando.",
     howHeading: "¿Cómo funciona la visita walk-in?",
     howSteps: [
       "Llegue dentro del horario (9 AM a 9 PM, todos los días).",
@@ -125,7 +125,7 @@ const COPY = {
       { name: "Diabetes, blood pressure and cholesterol management", slug: "condiciones-cronicas" },
     ],
     servicesNote:
-      "For specialized exams (such as the I-693 immigration medical exam) we recommend calling ahead.",
+      "For specialized exams (such as the I-693 immigration medical exam, temporarily paused until further notice) we recommend calling ahead.",
     howHeading: "How a walk-in visit works",
     howSteps: [
       "Come in within our hours (9 AM to 9 PM, every day).",
