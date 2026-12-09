@@ -19,6 +19,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 115 — cambios del 2026-12-09 (devueltas por error de GSC el 08/12)  📨 ENVIADA 09/12/2026
 
+- [ ] https://www.chlacaridad.com/blog/prueba-tuberculosis-fecha-limite-brazo-bcg  — cambiada 2026-12-09 (post nuevo del blog semanal)
+- [ ] https://www.chlacaridad.com/en/blog/prueba-tuberculosis-fecha-limite-brazo-bcg  — cambiada 2026-12-09 (post nuevo del blog semanal)
 - [ ] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-12-09
 - [ ] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-12-09
 - [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-12-09
@@ -27,8 +29,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-15 · 0 impr.
+
+## Tanda 116 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-12-09
+- [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-12-09
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
