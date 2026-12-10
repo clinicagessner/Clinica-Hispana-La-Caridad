@@ -30,24 +30,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-11-15 · 0 impr.
 - [x] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 
-## Tanda 116 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)
+## Tanda 116 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 10/12/2026
 
 - [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-12-09
 - [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-12-09
-
-## Tanda 117 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)
-
 - [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-10
-
-## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)
-
 - [ ] https://www.chlacaridad.com  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/walk-in  — cambiada 2026-12-10
+
+## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)
+
 - [ ] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/services  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/en/services  — cambiada 2026-12-10
