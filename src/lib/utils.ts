@@ -29,6 +29,12 @@ export function getLocalizedPromotion(promo: Promotion, locale: string) {
     blurb: (isEn && promo.blurbEn) || promo.blurb,
     includes: (isEn && promo.includesEn) || promo.includes,
     alt: (isEn && promo.altEn) || promo.alt,
+    whatsapp: promo.whatsapp
+      ? {
+          url: `https://wa.me/${promo.whatsapp.number}?text=${encodeURIComponent(promo.whatsapp.text)}`,
+          label: isEn ? promo.whatsapp.labelEn : promo.whatsapp.label,
+        }
+      : null,
   };
 }
 

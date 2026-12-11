@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { Phone, MapPin, ClipboardList, CheckCircle2, X } from "lucide-react";
+import { Phone, MapPin, ClipboardList, CheckCircle2, X, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CONTACT_INFO } from "@/lib/constants";
 import type { LocalizedPromotion } from "@/lib/utils";
@@ -116,6 +116,19 @@ export function PromotionDialog({ promo, formHref, onClose }: PromotionDialogPro
 
           {/* CTAs */}
           <div className="flex flex-col gap-2 pt-1">
+            {promo.whatsapp && (
+              <Button asChild size="lg" className="w-full gap-2 bg-[#1A7F45] text-white hover:bg-[#156B3A]">
+                <a
+                  href={promo.whatsapp.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${promo.whatsapp.label} — ${promo.title}`}
+                >
+                  <MessageCircle className="size-5" aria-hidden="true" />
+                  {promo.whatsapp.label}
+                </a>
+              </Button>
+            )}
             <Button
               asChild
               size="lg"
