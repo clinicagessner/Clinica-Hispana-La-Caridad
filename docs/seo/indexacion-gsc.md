@@ -17,24 +17,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)
+## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/services  — cambiada 2026-12-10
 - [ ] https://www.chlacaridad.com/en/services  — cambiada 2026-12-10
-
-## Tanda 119 — cambios del 2026-12-11 (promo chequeos en familia)
-
 - [ ] https://www.chlacaridad.com/  — cambiada 2026-12-11
 - [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-11
 - [ ] https://www.chlacaridad.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-11
-
-## Tanda 120
-
 - [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-12-10 · desconocida · pedida 2026-12-08 · 0 impr.
+
+## Tanda 120
+
 - [ ] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.chlacaridad.com/services/infecciones-urinarias  — cambiada 2026-10-04 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-11-16 · 1 impr.
 - [ ] https://www.chlacaridad.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
