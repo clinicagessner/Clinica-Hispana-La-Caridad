@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)  📨 ENVIADA 11/12/2026
+## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
 
-- [ ] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-10
-- [ ] https://www.chlacaridad.com/services  — cambiada 2026-12-10
-- [ ] https://www.chlacaridad.com/en/services  — cambiada 2026-12-10
-- [ ] https://www.chlacaridad.com/  — cambiada 2026-12-11
-- [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-11
-- [ ] https://www.chlacaridad.com/promociones  — cambiada 2026-12-11
-- [ ] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-11
-- [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-12-10 · desconocida · pedida 2026-12-08 · 0 impr.
+- [x] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-10
+- [x] https://www.chlacaridad.com/services  — cambiada 2026-12-10
+- [x] https://www.chlacaridad.com/en/services  — cambiada 2026-12-10
+- [x] https://www.chlacaridad.com/  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/en  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/promociones  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-12-10 · desconocida · pedida 2026-12-08 · 0 impr.
 
 ## Tanda 120
 
@@ -145,6 +145,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-08 | 10 | Tanda 113 |
 | 2026-12-09 | 10 | Tanda 115 |
 | 2026-12-10 | 10 | Tanda 116 |
+| 2026-12-11 | 10 | Tanda 118 |
 
 ## Historial (tandas pedidas)
 
