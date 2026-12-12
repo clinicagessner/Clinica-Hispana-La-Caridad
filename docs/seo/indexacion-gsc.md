@@ -10,81 +10,18 @@ La misma cuenta ve además un dominio antiguo sin verificar, `sc-domain:clinical
 Proceso: **Inspección de URLs** → pegar la URL completa → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-11; URL Inspection API, datos ANTIGUOS del 2026-09-17: antiguos (2026-09-17): --sin-fetch):** 14 de 116 URLs del sitemap indexadas · 102 sin indexar (54 descubierta sin indexar · 20 sin datos · 17 rastreada sin indexar · 11 desconocida).
+**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 64 de 116 URLs del sitemap indexadas · 52 sin indexar (27 descubierta sin indexar · 12 desconocida · 11 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 41 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 1 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
+48 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+## Tanda 119  📨 ENVIADA 12/12/2026
 
-- [x] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-10
-- [x] https://www.chlacaridad.com/services  — cambiada 2026-12-10
-- [x] https://www.chlacaridad.com/en/services  — cambiada 2026-12-10
-- [x] https://www.chlacaridad.com/  — cambiada 2026-12-11
-- [x] https://www.chlacaridad.com/en  — cambiada 2026-12-11
-- [x] https://www.chlacaridad.com/promociones  — cambiada 2026-12-11
-- [x] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-11
-- [x] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [x] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [x] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-12-10 · desconocida · pedida 2026-12-08 · 0 impr.
-
-## Tanda 120
-
-- [ ] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/infecciones-urinarias  — cambiada 2026-10-04 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-11-16 · 1 impr.
-- [ ] https://www.chlacaridad.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-11-05 · desconocida · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/cafe-alcohol-poca-agua-vejiga-hombre  — cambiada 2026-11-25 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-16 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/dolor-pelvico-mujer-causas-cuando-revisarse  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
-
-## Tanda 121
-
-- [ ] https://www.chlacaridad.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/examen-papanicolau-cerca-de-mi-houston  — cambiada 2026-11-10 · desconocida · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/hongos-piel-pies-pie-de-atleta-tina-comezon  — cambiada 2026-11-11 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-24 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/pastillas-presion-alta-no-dejarlas  — cambiada 2026-10-28 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/sangre-en-la-orina-causas-por-que-revisar  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/tos-despues-del-resfriado-bronquitis-cuando-consultar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/ultrasonido-pelvico-papanicolaou-chequeo-ginecologico  — cambiada 2026-10-21 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/urologo-houston-habla-espanol-salud-hombre  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/blog/vacuna-gripe-ninos-desde-6-meses-dudas-padres  — cambiada 2026-11-04 · sin datos de inspección · pedida 2026-11-04 · 0 impr.
-
-## Tanda 122
-
-- [ ] https://www.chlacaridad.com/opiniones  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/anticonceptivos  — cambiada 2026-09-18 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/cirugias-menores  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/unas-encarnadas  — cambiada 2026-11-23 · rastreada 2026-07-17 · rastreada sin indexar · pedida 2026-11-26 · 9 impr.
-- [ ] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-11-23 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-26 · 7 impr.
-- [ ] https://www.chlacaridad.com/en/blog  — cambiada 2026-09-18 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-11-17 · 6 impr.
-- [ ] https://www.chlacaridad.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/cafe-alcohol-poca-agua-vejiga-hombre  — cambiada 2026-11-25 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-10-06 · 0 impr.
-
-## Tanda 123
-
-- [ ] https://www.chlacaridad.com/en/blog/dolor-pelvico-mujer-causas-cuando-revisarse  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/examen-papanicolau-cerca-de-mi-houston  — cambiada 2026-11-10 · descubierta sin indexar · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-11-02 · rastreada 2026-08-27 · rastreada sin indexar · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/hongos-piel-pies-pie-de-atleta-tina-comezon  — cambiada 2026-11-11 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/pastillas-presion-alta-no-dejarlas  — cambiada 2026-10-28 · sin datos de inspección · pedida 2026-10-29 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-02 · rastreada 2026-05-22 · rastreada sin indexar · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/sangre-en-la-orina-causas-por-que-revisar  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/tos-despues-del-resfriado-bronquitis-cuando-consultar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-07 · 0 impr.
-
-## Tanda 124
-
-- [ ] https://www.chlacaridad.com/en/blog/ultrasonido-pelvico-papanicolaou-chequeo-ginecologico  — cambiada 2026-10-21 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/urologo-houston-habla-espanol-salud-hombre  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/blog/vacuna-gripe-ninos-desde-6-meses-dudas-padres  — cambiada 2026-11-04 · sin datos de inspección · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/opiniones  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-12-11 · rastreada 2026-11-01 · rastreada sin indexar · pedida 2026-12-06 · 1 impr.
+- [ ] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-11-23 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-26 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/ginecologia  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
@@ -700,3 +637,16 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 - [x] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-10
 - [x] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-12-10
 - [x] https://www.chlacaridad.com/walk-in  — cambiada 2026-12-10
+
+## Tanda 118 — cambios del 2026-12-10 (aviso de pausa del I-693 en diabetes, walk-in, servicios y portada)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+
+- [x] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-10
+- [x] https://www.chlacaridad.com/services  — cambiada 2026-12-10
+- [x] https://www.chlacaridad.com/en/services  — cambiada 2026-12-10
+- [x] https://www.chlacaridad.com/  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/en  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/promociones  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-10 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-12-10 · desconocida · pedida 2026-12-08 · 0 impr.
