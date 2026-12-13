@@ -17,12 +17,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 48 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 119  📨 ENVIADA 12/12/2026
+## Tanda 119  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-12-11 · rastreada 2026-11-01 · rastreada sin indexar · pedida 2026-12-06 · 1 impr.
-- [ ] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-11-23 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/ginecologia  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-12-11 · rastreada 2026-11-01 · rastreada sin indexar · pedida 2026-12-06 · 1 impr.
+- [x] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-11-23 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-26 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/ginecologia  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -83,6 +83,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-09 | 10 | Tanda 115 |
 | 2026-12-10 | 10 | Tanda 116 |
 | 2026-12-11 | 10 | Tanda 118 |
+| 2026-12-12 | 4 | Tanda 119 |
 
 ## Historial (tandas pedidas)
 
