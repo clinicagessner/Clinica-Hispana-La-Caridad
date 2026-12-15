@@ -10,21 +10,13 @@ La misma cuenta ve además un dominio antiguo sin verificar, `sc-domain:clinical
 Proceso: **Inspección de URLs** → pegar la URL completa → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-14; URL Inspection API, datos de hoy 2026-12-14):** 67 de 116 URLs del sitemap indexadas · 49 sin indexar (24 descubierta sin indexar · 15 desconocida · 10 rastreada sin indexar).
+**Estado (actualizado 2026-12-15; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 67 de 116 URLs del sitemap indexadas · 49 sin indexar (24 descubierta sin indexar · 15 desconocida · 10 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 6 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-43 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+49 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios.
 <!-- /tandas:auto -->
-
-## Tanda 120  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
-
-- [x] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-09-18 · desconocida · pedida 2026-11-30 · 0 impr.
-- [x] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.chlacaridad.com/services/prueba-embarazo  — cambiada 2026-09-18 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.chlacaridad.com/services/prueba-strep  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-09-18 · desconocida · pedida 2026-11-30 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -661,3 +653,12 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 - [x] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-11-23 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-26 · 0 impr.
 - [x] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
 - [x] https://www.chlacaridad.com/en/services/ginecologia  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
+
+## Tanda 120  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
+
+- [x] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-09-18 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-09-18 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-embarazo  — cambiada 2026-09-18 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-strep  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-09-18 · desconocida · pedida 2026-11-30 · 0 impr.
