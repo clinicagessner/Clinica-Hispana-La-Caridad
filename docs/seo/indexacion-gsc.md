@@ -79,13 +79,14 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-11 | 10 | Tanda 118 |
 | 2026-12-12 | 4 | Tanda 119 |
 | 2026-12-14 | 6 | Tanda 120 |
+| 2026-12-16 | 2 | Tanda 121 |
 
 ## Historial (tandas pedidas)
 
-## Tanda 121 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026
+## Tanda 121 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026  ✅ PEDIDA 16/12/2026
 
-- [ ] https://www.chlacaridad.com/blog/conjuntivitis-adultos-virus-alergia-bacteria  — cambiada 2026-12-16
-- [ ] https://www.chlacaridad.com/en/blog/conjuntivitis-adultos-virus-alergia-bacteria  — cambiada 2026-12-16
+- [x] https://www.chlacaridad.com/blog/conjuntivitis-adultos-virus-alergia-bacteria  — cambiada 2026-12-16
+- [x] https://www.chlacaridad.com/en/blog/conjuntivitis-adultos-virus-alergia-bacteria  — cambiada 2026-12-16
 
 ## Tanda 1 — 18 de septiembre de 2026  ✅ PEDIDA 18/09/2026
 
