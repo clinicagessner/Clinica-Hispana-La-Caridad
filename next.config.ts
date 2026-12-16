@@ -56,7 +56,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     // localePrefix: "as-needed" -> ES sin prefijo (/services/...),
     // EN con prefijo (/en/services/...). Cubrimos ambos.
-    return Object.entries(RETIRED_SERVICE_SLUGS).flatMap(([from, to]) => [
+    // La copia en *.vercel.app de producción respondía 200 y Google la usaba para
+    // descubrir URLs (2026-12-16): se manda al dominio con 308. Solo este host exacto,
+    // así las vistas previas de Vercel siguen funcionando.
+    const hostRedirect = {
+      source: "/:path*",
+      has: [{ type: "host" as const, value: "clinica-hispana-la-caridad.vercel.app" }],
+      destination: "https://www.chlacaridad.com/:path*",
+      permanent: true,
+    };
+    return [hostRedirect, ...Object.entries(RETIRED_SERVICE_SLUGS).flatMap(([from, to]) => [
       {
         source: `/services/${from}`,
         destination: `/services/${to}`,
@@ -67,7 +76,7 @@ const nextConfig: NextConfig = {
         destination: `/en/services/${to}`,
         permanent: true,
       },
-    ]);
+    ])];
   },
   async headers() {
     return [
