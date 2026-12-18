@@ -17,14 +17,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 45 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 122  📨 ENVIADA 17/12/2026
+## Tanda 122  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
 
-- [ ] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-11-23 · desconocida · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-18 · rastreada 2026-11-19 · rastreada sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-11-23 · desconocida · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-18 · rastreada 2026-11-19 · rastreada sin indexar · pedida 2026-12-03 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -88,6 +88,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-12 | 4 | Tanda 119 |
 | 2026-12-14 | 6 | Tanda 120 |
 | 2026-12-16 | 2 | Tanda 121 |
+| 2026-12-18 | 6 | Tanda 122 |
 
 ## Historial (tandas pedidas)
 
