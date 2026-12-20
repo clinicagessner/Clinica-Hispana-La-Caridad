@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 37 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
 <!-- /tandas:auto -->
 
-## Tanda 123  📨 ENVIADA 20/12/2026
+## Tanda 123  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
 
-- [ ] https://www.chlacaridad.com/services/alergias  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-09-18 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-09-18 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-31 · rastreada sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-09-18 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-11-05 · desconocida · pedida 2026-12-06 · 0 impr.
+- [x] https://www.chlacaridad.com/services/alergias  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-09-18 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-09-18 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-11-27 · rastreada 2026-07-31 · rastreada sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-09-18 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-11-23 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-11-05 · desconocida · pedida 2026-12-06 · 0 impr.
 
 ## Tanda 124
 
@@ -100,6 +100,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-14 | 6 | Tanda 120 |
 | 2026-12-16 | 2 | Tanda 121 |
 | 2026-12-18 | 6 | Tanda 122 |
+| 2026-12-20 | 10 | Tanda 123 |
 
 ## Historial (tandas pedidas)
 
