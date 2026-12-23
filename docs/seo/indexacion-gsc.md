@@ -10,20 +10,25 @@ La misma cuenta ve además un dominio antiguo sin verificar, `sc-domain:clinical
 Proceso: **Inspección de URLs** → pegar la URL completa → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 70 de 118 URLs del sitemap indexadas · 48 sin indexar (20 descubierta sin indexar · 19 desconocida · 9 rastreada sin indexar).
+**Estado (actualizado 2026-12-23; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 70 de 118 URLs del sitemap indexadas · 48 sin indexar (20 descubierta sin indexar · 19 desconocida · 9 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 5 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-43 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-23).
+38 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 125  📨 ENVIADA 22/12/2026
+## Tanda 125  📨 ENVIADA 23/12/2026
 
 - [ ] https://www.chlacaridad.com/en/services/drenaje-abscesos  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/electrocardiograma  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/examen-heces  — cambiada 2026-09-18 · desconocida · pedida 2026-12-08 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-09-18 · desconocida · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-09-18 · desconocida · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
