@@ -19,6 +19,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 125  📨 ENVIADA 23/12/2026
 
+- [ ] https://www.chlacaridad.com/blog/intoxicacion-comida-recalentado-fiestas-tamales-pozole  — post nuevo 2026-12-23 (blog semanal)
+- [ ] https://www.chlacaridad.com/en/blog/intoxicacion-comida-recalentado-fiestas-tamales-pozole  — post nuevo 2026-12-23 (blog semanal)
 - [ ] https://www.chlacaridad.com/en/services/drenaje-abscesos  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/electrocardiograma  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
@@ -27,8 +29,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-09-18 · desconocida · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-10-04 · desconocida · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-09-18 · desconocida · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
+
+## Tanda 126 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)
+
+- [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-23
+- [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-23
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
