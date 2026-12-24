@@ -228,5 +228,21 @@
  },
  "en|blog|bienvenidos-clinica-hispana-la-caridad": {
   "d": "Discover our Hispanic medical clinic on Fondren Rd, Houston. Professional care in Spanish, affordable prices, and a team committed to your health."
+ },
+ "es|pagina|services": {
+  "t": "Nuestros Servicios | Clínica Hispana La Caridad"
+ },
+ "en|pagina|services": {
+  "t": "Our Services | Clínica Hispana La Caridad"
+ },
+ "en|pagina|promociones": {
+  "t": "Medical Promotions & Packages in Houston, TX | La Caridad",
+  "d": "Medical promotions on Fondren Rd, Houston: men's and women's check-ups, hormone panels, STD testing, DOT physical and more. Walk-ins welcome, Spanish-speaking staff."
+ },
+ "es|pagina|walk-in": {
+  "t": "Clínica Sin Cita Houston Abierta 9 AM-9 PM | La Caridad"
+ },
+ "en|pagina|walk-in": {
+  "t": "Walk-in Clinic Houston Open 9 AM-9 PM | La Caridad"
  }
 }

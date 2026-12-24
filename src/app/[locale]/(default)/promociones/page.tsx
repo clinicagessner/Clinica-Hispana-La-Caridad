@@ -9,6 +9,7 @@ import { PROMOTIONS, SITE_CONFIG, GOOGLE_REVIEWS_DATA } from "@/lib/constants";
 import { getLocalizedPromotion } from "@/lib/utils";
 import { getGooglePlaceData } from "@/lib/google-places";
 
+import { metaUnica } from "@/lib/meta-unica";
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -17,7 +18,7 @@ type MetadataProps = {
   params: Promise<{ locale: string }>;
 };
 
-export async function generateMetadata({
+async function metadataBase({
   params,
 }: MetadataProps): Promise<Metadata> {
   const { locale } = await params;
@@ -200,4 +201,9 @@ export default async function PromocionesPage({ params }: Props) {
       </main>
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale } = await props.params;
+  return metaUnica(await metadataBase(props), "pagina", locale, "promociones");
 }
