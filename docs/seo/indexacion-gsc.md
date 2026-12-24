@@ -12,9 +12,9 @@ Proceso: **Inspección de URLs** → pegar la URL completa → **Solicitar index
 <!-- tandas:auto -->
 **Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 70 de 120 URLs del sitemap indexadas · 50 sin indexar (20 descubierta sin indexar · 19 desconocida · 9 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 5 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 42 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-43 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-25).
+5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
 ## Tanda 126 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)
@@ -42,12 +42,74 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
 
-## Tanda 127
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
-- [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-09-18 · desconocida · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/walk-in  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/en/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/services  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [ ] https://www.chlacaridad.com/services/anticonceptivos  — cambiada 2026-12-24
+
+## Tanda 131
+
+- [ ] https://www.chlacaridad.com/services/infecciones-urinarias  — cambiada 2026-12-24 · rastreada 2026-11-18 · indexada · pedida 2026-11-16 · 55 impr.
+- [ ] https://www.chlacaridad.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24 · rastreada 2026-12-09 · indexada · pedida 2026-12-03 · 23 impr.
+- [ ] https://www.chlacaridad.com/services/suturas-heridas  — cambiada 2026-12-24 · rastreada 2026-11-17 · indexada · pedida 2026-11-30 · 15 impr.
+- [ ] https://www.chlacaridad.com/services/cirugias-menores  — cambiada 2026-12-24 · rastreada 2026-12-17 · indexada · pedida 2026-11-21 · 8 impr.
+- [ ] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-12-24 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-12-14 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-12-24 · desconocida · pedida 2026-12-14 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-17 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-24 · desconocida · pedida 2026-12-11 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-12-24 · desconocida · pedida 2026-12-20 · 0 impr.
+
+## Tanda 132
+
+- [ ] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-12-24 · rastreada 2026-12-19 · indexada · pedida 2026-12-20 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/extraccion-implantes  — cambiada 2026-12-24 · desconocida · pedida 2026-12-17 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-24 · desconocida · pedida 2026-12-11 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/prueba-embarazo  — cambiada 2026-12-24 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-12-14 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/prueba-strep  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-12-24 · desconocida · pedida 2026-12-20 · 0 impr.
+- [ ] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-24 · desconocida · pedida 2026-12-20 · 0 impr.
+
+## Tanda 133
+
+- [ ] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-12-24 · desconocida · pedida 2026-12-20 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/farmacia  — cambiada 2026-12-24 · rastreada 2026-11-01 · rastreada sin indexar · pedida 2026-12-12 · 1 impr.
+- [ ] https://www.chlacaridad.com/en/services/unas-encarnadas  — cambiada 2026-12-24 · rastreada 2026-11-01 · indexada · pedida 2026-11-26 · 1 impr.
+- [ ] https://www.chlacaridad.com/en/services  — cambiada 2026-12-24 · desconocida · pedida 2026-12-11 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/anticonceptivos  — cambiada 2026-12-24 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-12-21 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/cirugias-menores  — cambiada 2026-12-24 · desconocida · pedida 2026-12-21 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/curacion-heridas  — cambiada 2026-12-24 · desconocida · pedida 2026-12-21 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/drenaje-abscesos  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/electrocardiograma  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-24 · rastreada 2026-11-19 · rastreada sin indexar · pedida 2026-12-17 · 0 impr.
+
+## Tanda 134
+
+- [ ] https://www.chlacaridad.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/examen-dot  — cambiada 2026-12-24 · desconocida · pedida 2026-12-11 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/examen-heces  — cambiada 2026-12-24 · desconocida · pedida 2026-12-23 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/examenes-inmigracion  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/examenes-sangre  — cambiada 2026-12-24 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-12-21 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/extraccion-implantes  — cambiada 2026-12-24 · desconocida · pedida 2026-12-23 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/infecciones-urinarias  — cambiada 2026-12-24 · desconocida · pedida 2026-12-23 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/prueba-embarazo  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-12-24 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-12-24 · desconocida · pedida 2026-12-10 · 0 impr.
+
+## Tanda 135
+
+- [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-12-24 · desconocida · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-12-24 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
