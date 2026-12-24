@@ -22,6 +22,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-23
 - [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-23
 
+## Tanda 128 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.chlacaridad.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-25
+
 ## Tanda 127
 
 - [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
