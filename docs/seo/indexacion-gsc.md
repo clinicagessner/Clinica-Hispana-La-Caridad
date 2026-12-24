@@ -29,11 +29,23 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-25
 
+## Tanda 129 — cambios del 2026-12-25 (FAQ de servicios con redacción propia)
+
+- [ ] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/services/alergias  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-12-25
+- [ ] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
+
 ## Tanda 127
 
 - [ ] https://www.chlacaridad.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/suturas-heridas  — cambiada 2026-09-18 · desconocida · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/ultrasonido  — cambiada 2026-09-18 · desconocida · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.chlacaridad.com/en/services/vacunas  — cambiada 2026-09-18 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 
