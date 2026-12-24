@@ -16,12 +16,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Depende de tu condición; por lo general cada 3 a 6 meses para diabetes, presión o colesterol. Te damos un plan de seguimiento personalizado."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Tengo que sacar cita para mi control de diabetes o presión?",
+        "answer": "No. Puede venir a la Fondren cualquier día entre 9 AM y 9 PM para su control; si quiere una hora fija para sus revisiones, llámenos y se la apartamos."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Puedo llevar mi control crónico sin seguro médico?",
+        "answer": "Sí. Sus consultas de seguimiento y los análisis de control se pagan directamente, con precios que le decimos antes, sin seguro."
       },
       {
         "question": "¿Tienen laboratorio y cuándo salen los resultados?",
@@ -38,12 +38,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "It depends on your condition; usually every 3 to 6 months for diabetes, blood pressure or cholesterol. We give you a personalized follow-up plan."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need to book my diabetes or blood pressure check?",
+        "answer": "No. You can come to Fondren any day between 9 AM and 9 PM for your check; if you'd like a set time for your follow-ups, call us and we'll hold it."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Can I manage a chronic condition without insurance?",
+        "answer": "Yes. Follow-up visits and control labs are self-pay, with prices we give you up front, no insurance needed."
       },
       {
         "question": "Do you have a lab, and when are results ready?",
@@ -62,12 +62,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Usamos principalmente la TSH y, si es necesario, T3 y T4 para evaluar cómo funciona tu tiroides."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para revisar la tiroides?",
+        "answer": "No hace falta: le atendemos sin cita todos los días de 9 AM a 9 PM y, si el médico lo indica, le tomamos la muestra para el perfil tiroideo en la misma visita."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto me cuesta la revisión de tiroides si no tengo seguro?",
+        "answer": "No pedimos seguro. Le decimos el precio de la consulta y del análisis de tiroides antes de hacerlo, para que no haya sorpresas."
       }
     ],
     "faqsEn": [
@@ -76,12 +76,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "We mainly use TSH and, if needed, T3 and T4 to evaluate how your thyroid is working."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a thyroid check?",
+        "answer": "No need: we see walk-ins every day from 9 AM to 9 PM and, if the doctor orders it, we draw the sample for the thyroid panel at the same visit."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "What does a thyroid check cost without insurance?",
+        "answer": "We don't ask for insurance. We tell you the price of the visit and the thyroid test before doing them, so there are no surprises."
       }
     ]
   },
@@ -92,12 +92,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Sí, evaluamos y tratamos alergias respiratorias (rinitis, congestión) y de la piel (ronchas, comezón)."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Puedo ir sin cita por una alergia?",
+        "answer": "Sí. Si tiene estornudos, ronchas o picazón, venga a la Fondren sin cita entre 9 AM y 9 PM, cualquier día de la semana."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Tratan alergias a pacientes sin seguro?",
+        "answer": "Sí. La consulta por alergias es de pago directo y a precio accesible; pregunte el costo en recepción antes de pasar."
       }
     ],
     "faqsEn": [
@@ -106,12 +106,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Yes, we evaluate and treat respiratory allergies (rhinitis, congestion) and skin allergies (hives, itching)."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Can I walk in for an allergy?",
+        "answer": "Yes. If you have sneezing, hives or itching, come to Fondren without an appointment between 9 AM and 9 PM, any day of the week."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Do you treat allergies for patients without insurance?",
+        "answer": "Yes. The allergy visit is self-pay and affordably priced; ask about the cost at the front desk before you go in."
       }
     ]
   },
@@ -122,12 +122,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Sí, hacemos pruebas rápidas de influenza y COVID y te damos el resultado y el tratamiento el mismo día."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Tengo que hacer cita si tengo tos, gripe o fiebre?",
+        "answer": "No. Para gripe, tos o fiebre puede llegar directo; atendemos sin cita los siete días, de 9 AM a 9 PM."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Me atienden por gripe o COVID sin seguro?",
+        "answer": "Sí. No necesita seguro para la consulta ni para las pruebas rápidas; le informamos el precio antes."
       }
     ],
     "faqsEn": [
@@ -136,12 +136,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Yes, we run rapid flu and COVID tests and give you the result and treatment the same day."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a cough, flu or fever?",
+        "answer": "No. For flu, cough or fever you can come straight in; we take walk-ins seven days a week, 9 AM to 9 PM."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Will you see me for flu or COVID without insurance?",
+        "answer": "Yes. You don't need insurance for the visit or the rapid tests; we tell you the price beforehand."
       }
     ]
   },
@@ -152,12 +152,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Sí, trae el formulario de tu escuela o equipo deportivo y lo completamos durante la visita."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Hay que hacer cita para el examen físico de la escuela?",
+        "answer": "No. Traiga a su hijo sin cita cualquier día de 9 AM a 9 PM, con el formulario de la escuela o del deporte si se lo pidieron."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta el examen físico escolar sin seguro?",
+        "answer": "El examen físico escolar se paga directo, sin seguro, y le damos el precio antes de empezar."
       }
     ],
     "faqsEn": [
@@ -166,12 +166,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Yes, bring your school or sports-team form and we complete it during the visit."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a school physical?",
+        "answer": "No. Bring your child in without an appointment any day from 9 AM to 9 PM, with the school or sports form if they gave you one."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is a school physical without insurance?",
+        "answer": "The school physical is self-pay, no insurance needed, and we give you the price before we start."
       }
     ]
   },
@@ -236,12 +236,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Nuestras pruebas son confiables y las confirma personal médico; también podemos orientarte sobre los siguientes pasos."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para la prueba de embarazo?",
+        "answer": "No. Puede venir sin cita a la Fondren y hacerse la prueba de embarazo el día que lo necesite, entre 9 AM y 9 PM."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Puedo hacerme la prueba de embarazo sin seguro?",
+        "answer": "Sí. La prueba es de pago directo y a precio accesible; no le pedimos seguro médico."
       }
     ],
     "faqsEn": [
@@ -250,12 +250,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Our tests are reliable and confirmed by medical staff; we can also guide you on next steps."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a pregnancy test?",
+        "answer": "No. You can walk in at Fondren and take a pregnancy test the day you need it, between 9 AM and 9 PM."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Can I get a pregnancy test without insurance?",
+        "answer": "Yes. The test is self-pay and affordable; we don't ask for health insurance."
       }
     ]
   },
@@ -266,12 +266,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Ofrecemos orientación, pastillas anticonceptivas e inyección, y te ayudamos a elegir el método adecuado para ti."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Tengo que sacar cita para empezar un método anticonceptivo?",
+        "answer": "No. Venga sin cita cualquier día entre 9 AM y 9 PM; en la consulta revisamos qué método le conviene más."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Puedo conseguir anticonceptivos sin seguro?",
+        "answer": "Sí. La consulta de planificación familiar es de pago directo; le decimos el costo del método antes de aplicarlo."
       }
     ],
     "faqsEn": [
@@ -280,12 +280,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "We offer guidance, birth control pills and the injection, and help you choose the right method for you."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment to start birth control?",
+        "answer": "No. Walk in any day between 9 AM and 9 PM; during the visit we go over which method suits you best."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Can I get birth control without insurance?",
+        "answer": "Yes. The family planning visit is self-pay; we tell you the cost of the method before it's placed."
       }
     ]
   },
@@ -296,12 +296,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Se realiza con anestesia local, por lo que las molestias son mínimas. El procedimiento toma pocos minutos."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para quitarme el implante del brazo?",
+        "answer": "Puede venir sin cita de 9 AM a 9 PM; si prefiere asegurar la hora del retiro, llámenos y se la reservamos."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta quitar el implante sin seguro?",
+        "answer": "No necesita seguro. El retiro del implante se paga directo y le decimos el precio en recepción antes del procedimiento."
       }
     ],
     "faqsEn": [
@@ -310,12 +310,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "It's done with local anesthesia, so discomfort is minimal. The procedure takes just a few minutes."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment to have my arm implant removed?",
+        "answer": "You can walk in from 9 AM to 9 PM; if you'd rather lock in the time for the removal, call us and we'll reserve it."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is implant removal without insurance?",
+        "answer": "You don't need insurance. Implant removal is self-pay and we give you the price at the front desk before the procedure."
       }
     ]
   },
@@ -380,12 +380,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Depende del análisis: algunos se leen en la clínica y otros vienen del laboratorio. Te avisamos en cuanto llegan y te los explicamos en español, con el reporte impreso para llevarlo."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Tengo que hacer cita para un análisis de sangre?",
+        "answer": "No. Puede venir sin cita a tomarse la muestra cualquier día de 9 AM a 9 PM; si el análisis pide ayuno, le avisamos antes."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Hacen análisis de sangre a pacientes sin seguro?",
+        "answer": "Sí. Los análisis de sangre son de pago directo, sin seguro, y el precio se lo damos antes de tomar la muestra."
       }
     ],
     "faqsEn": [
@@ -394,42 +394,42 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "In most cases results are ready the same day or very soon, and we explain them to you in Spanish."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a blood test?",
+        "answer": "No. You can walk in for your blood draw any day from 9 AM to 9 PM; if the test requires fasting, we let you know beforehand."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Do you do blood tests for patients without insurance?",
+        "answer": "Yes. Blood tests are self-pay, no insurance needed, and we give you the price before the sample is taken."
       }
     ]
   },
   "infecciones-urinarias": {
     "faqs": [
       {
-        "question": "¿Puedo recibir tratamiento el mismo día?",
-        "answer": "Sí, hacemos el examen de orina en la clínica y, si hay infección, sales con tu tratamiento el mismo día."
+        "question": "¿Me dan el tratamiento para la infección de orina ese mismo día?",
+        "answer": "Sí. El examen de orina se hace aquí mismo y, si confirma la infección, el médico le receta el tratamiento antes de que se vaya."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita si creo que tengo infección de orina?",
+        "answer": "No. Si arde al orinar o va al baño muy seguido, venga sin cita a la Fondren entre 9 AM y 9 PM."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Me atienden una infección urinaria sin seguro?",
+        "answer": "Sí. La consulta y el examen de orina se pagan directo, sin seguro médico, con precio que le decimos antes."
       }
     ],
     "faqsEn": [
       {
-        "question": "Can I get treatment the same day?",
-        "answer": "Yes, we run the urine test at the clinic and, if there's an infection, you leave with your treatment the same day."
+        "question": "Will I get UTI treatment that same day?",
+        "answer": "Yes. The urine test is done right here and, if it confirms an infection, the doctor prescribes your treatment before you leave."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment if I think I have a UTI?",
+        "answer": "No. If it burns when you urinate or you're going very often, walk in at Fondren between 9 AM and 9 PM."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Will you treat a urinary infection without insurance?",
+        "answer": "Yes. The visit and the urine test are self-pay, no insurance needed, at a price we tell you first."
       }
     ]
   },
@@ -440,12 +440,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Te entregamos un recipiente e instrucciones claras para recolectar la muestra en casa y traerla a la clínica."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Hay que sacar cita para el examen de heces?",
+        "answer": "No. Venga sin cita de 9 AM a 9 PM; le explicamos cómo tomar la muestra y dónde entregarla."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta el examen de heces si no tengo seguro?",
+        "answer": "El examen de heces es de pago directo; no le pedimos seguro y le damos el precio antes."
       }
     ],
     "faqsEn": [
@@ -454,12 +454,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "We give you a container and clear instructions to collect the sample at home and bring it to the clinic."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a stool test?",
+        "answer": "No. Walk in from 9 AM to 9 PM; we explain how to collect the sample and where to drop it off."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is a stool test without insurance?",
+        "answer": "The stool test is self-pay; we don't ask for insurance and we give you the price up front."
       }
     ]
   },
@@ -470,12 +470,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "La prueba rápida de estreptococo da resultado en pocos minutos durante tu visita."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Puedo llegar sin cita para la prueba de estreptococo?",
+        "answer": "Sí. Si le duele mucho la garganta, venga sin cita cualquier día entre 9 AM y 9 PM y le hacemos la prueba rápida."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Hacen la prueba de strep sin seguro?",
+        "answer": "Sí. La prueba rápida de estreptococo se paga directo, sin seguro, a precio accesible."
       }
     ],
     "faqsEn": [
@@ -484,12 +484,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "The rapid strep test gives a result in just a few minutes during your visit."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Can I walk in for a strep test?",
+        "answer": "Yes. If your throat really hurts, come in without an appointment any day between 9 AM and 9 PM and we'll run the rapid test."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Do you do strep tests without insurance?",
+        "answer": "Yes. The rapid strep test is self-pay, no insurance needed, and affordably priced."
       }
     ]
   },
@@ -500,12 +500,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Sí, la prueba cutánea (PPD) se lee entre 48 y 72 horas después de aplicarla; te damos la cita de lectura."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para la prueba de tuberculosis?",
+        "answer": "Para aplicarla no: venga sin cita de 9 AM a 9 PM. La lectura sí tiene fecha, y se la damos al aplicarle la prueba."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta la prueba de TB sin seguro?",
+        "answer": "La prueba de tuberculosis es de pago directo, sin seguro; el precio incluye la aplicación y se lo decimos antes."
       }
     ],
     "faqsEn": [
@@ -514,12 +514,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Yes, the skin test (PPD) is read 48 to 72 hours after it's placed; we schedule your reading appointment."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a TB test?",
+        "answer": "Not to have it placed: walk in from 9 AM to 9 PM. The reading does have a date, which we give you when the test is placed."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is a TB test without insurance?",
+        "answer": "The tuberculosis test is self-pay, no insurance needed; we tell you the price for placement beforehand."
       }
     ]
   },
@@ -530,12 +530,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Sí, todas las pruebas de STD son completamente confidenciales y se realizan con respeto y sin juicios."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Tengo que hacer cita para una prueba de ETS?",
+        "answer": "No. Puede venir sin cita, de 9 AM a 9 PM; la consulta es privada y en español."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Puedo hacerme pruebas de ETS sin seguro?",
+        "answer": "Sí. Las pruebas de transmisión sexual son de pago directo y confidenciales; no necesita seguro médico."
       }
     ],
     "faqsEn": [
@@ -544,42 +544,42 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Yes, all STD testing is completely confidential and done with respect and without judgment."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for an STD test?",
+        "answer": "No. You can walk in from 9 AM to 9 PM; the visit is private and in Spanish."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Can I get STD testing without insurance?",
+        "answer": "Yes. Sexually transmitted infection tests are self-pay and confidential; you don't need health insurance."
       }
     ]
   },
   "examen-alcohol-drogas": {
     "faqs": [
       {
-        "question": "¿Entregan documentación para el trabajo?",
-        "answer": "Sí, te entregamos la documentación del resultado para tu empleador o trámite."
+        "question": "¿Me dan un comprobante del resultado para mi empleo?",
+        "answer": "Sí. Al terminar le entregamos el documento con el resultado, listo para su empleador o el trámite que lo pidió."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para el examen de drogas o alcohol?",
+        "answer": "No. Venga sin cita cualquier día de 9 AM a 9 PM; traiga una identificación y, si su empleador le dio un formulario, también."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta el examen de drogas sin seguro?",
+        "answer": "El examen de alcohol y drogas se paga directo; no pedimos seguro y le decimos el precio en recepción."
       }
     ],
     "faqsEn": [
       {
-        "question": "Do you provide documentation for work?",
-        "answer": "Yes, we give you documentation of the result for your employer or paperwork."
+        "question": "Do I get proof of the result for my job?",
+        "answer": "Yes. When it's done we hand you the document with the result, ready for your employer or whoever asked for it."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a drug or alcohol test?",
+        "answer": "No. Walk in any day from 9 AM to 9 PM; bring an ID and, if your employer gave you a form, bring that too."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is a drug test without insurance?",
+        "answer": "The alcohol and drug test is self-pay; we don't ask for insurance and we tell you the price at the front desk."
       }
     ]
   },
@@ -590,12 +590,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "No, es un estudio rápido y sin dolor; solo se colocan electrodos en la piel por unos minutos."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Hay que hacer cita para un electrocardiograma?",
+        "answer": "No. Si el médico lo indica en su consulta, el electrocardiograma se hace ese mismo día; venga sin cita de 9 AM a 9 PM."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Me hacen un electrocardiograma sin seguro?",
+        "answer": "Sí. El electrocardiograma es de pago directo, sin seguro médico, y le damos el precio antes."
       }
     ],
     "faqsEn": [
@@ -604,12 +604,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "No, it's a fast, painless test; electrodes are simply placed on the skin for a few minutes."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for an EKG?",
+        "answer": "No. If the doctor orders it during your visit, the EKG is done that same day; walk in from 9 AM to 9 PM."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Can I get an EKG without insurance?",
+        "answer": "Yes. The EKG is self-pay, no health insurance needed, and we give you the price beforehand."
       }
     ]
   },
@@ -620,12 +620,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "No, el ultrasonido no usa radiación, por lo que es seguro incluso durante el embarazo."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para un ultrasonido?",
+        "answer": "Puede venir sin cita de 9 AM a 9 PM; si es un ultrasonido que pide preparación, como el abdominal, llame antes y le explicamos."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta un ultrasonido sin seguro?",
+        "answer": "El ultrasonido es de pago directo; no necesita seguro y le decimos el precio según el tipo de estudio."
       }
     ],
     "faqsEn": [
@@ -634,12 +634,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "No, ultrasound uses no radiation, so it's safe even during pregnancy."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for an ultrasound?",
+        "answer": "You can walk in from 9 AM to 9 PM; if the ultrasound needs preparation, like an abdominal one, call ahead and we'll explain."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is an ultrasound without insurance?",
+        "answer": "The ultrasound is self-pay; you don't need insurance and we tell you the price based on the type of study."
       }
     ]
   },
@@ -650,12 +650,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Si cumples los requisitos de FMCSA, el certificado se entrega al terminar el examen. Si la presión sale alta o hace falta un informe de tu especialista, se emite cuando esté resuelto."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Tengo que hacer cita para el examen DOT?",
+        "answer": "No. Venga sin cita cualquier día de 9 AM a 9 PM; traiga su licencia y la lista de medicamentos que toma."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta el examen DOT sin seguro?",
+        "answer": "El examen DOT se paga directo, sin seguro médico; le damos el precio en recepción antes de empezar."
       }
     ],
     "faqsEn": [
@@ -664,12 +664,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "If you meet the FMCSA requirements, the certificate is issued at the end of the exam. If your blood pressure is high or a report from your specialist is needed, it is issued once that is resolved."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a DOT physical?",
+        "answer": "No. Walk in any day from 9 AM to 9 PM; bring your license and a list of the medications you take."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is a DOT physical without insurance?",
+        "answer": "The DOT physical is self-pay, no health insurance needed; we give you the price at the front desk before we start."
       }
     ]
   },
@@ -680,12 +680,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Sí, el examen lo realiza un médico autorizado (civil surgeon) y te entregamos el Formulario I-693 sellado."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para el examen de inmigración?",
+        "answer": "El examen I-693 está temporalmente pausado hasta nuevo aviso. Llámenos y le avisamos cuando vuelva a estar disponible."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿El examen de inmigración requiere seguro médico?",
+        "answer": "No se necesita seguro: es un examen de pago directo. Por ahora el I-693 está temporalmente pausado hasta nuevo aviso."
       }
     ],
     "faqsEn": [
@@ -694,12 +694,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Yes, the exam is performed by an authorized civil surgeon and we give you the sealed Form I-693."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for the immigration exam?",
+        "answer": "The I-693 exam is temporarily paused until further notice. Call us and we'll let you know when it's available again."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Does the immigration exam require health insurance?",
+        "answer": "No insurance is needed: it's a self-pay exam. For now the I-693 is temporarily paused until further notice."
       }
     ]
   },
@@ -710,12 +710,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Aplicamos la vacuna contra la influenza (flu) y el toxoide tetánico; pregúntanos cuál te conviene."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Puedo vacunarme sin cita?",
+        "answer": "Sí. Venga a la Fondren cualquier día de 9 AM a 9 PM y le aplicamos la vacuna que le corresponda."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Me vacunan aunque no tenga seguro?",
+        "answer": "Sí. Las vacunas son de pago directo y a precio accesible; no necesita seguro médico."
       }
     ],
     "faqsEn": [
@@ -724,12 +724,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "We administer the influenza (flu) vaccine and tetanus toxoid; ask us which one you need."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Can I get vaccinated without an appointment?",
+        "answer": "Yes. Come to Fondren any day from 9 AM to 9 PM and we'll give you the vaccine you need."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Will you vaccinate me if I don't have insurance?",
+        "answer": "Yes. Vaccines are self-pay and affordable; you don't need health insurance."
       }
     ]
   },
@@ -740,12 +740,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Lo aplica y supervisa personal médico, tras una breve evaluación para confirmar que el suero de vitamina B12 es adecuado para ti."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para un suero vitaminado?",
+        "answer": "No es necesario: atendemos sin cita de 9 AM a 9 PM. Antes del suero, el médico revisa si es adecuado para usted."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta un suero vitaminado sin seguro?",
+        "answer": "Los sueros vitaminados son de pago directo; no pedimos seguro y el precio se lo damos antes de aplicarlo."
       }
     ],
     "faqsEn": [
@@ -754,12 +754,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "It's administered and monitored by medical staff, after a brief evaluation to confirm the vitamin B12 drip is right for you."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a vitamin IV?",
+        "answer": "It's not necessary: we see walk-ins from 9 AM to 9 PM. Before the IV, the doctor checks whether it's right for you."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is a vitamin IV without insurance?",
+        "answer": "Vitamin IVs are self-pay; we don't ask for insurance and we give you the price before it's given."
       }
     ]
   },
@@ -770,12 +770,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Sí, atendemos cortes y heridas sin cita previa; entre más pronto, menor el riesgo de infección."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Puedo ir sin cita si me corté y necesito puntos?",
+        "answer": "Sí. Si la cortada necesita puntos, venga directo de 9 AM a 9 PM. Si sangra mucho o es muy profunda, vaya a emergencias."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuestan los puntos de sutura sin seguro?",
+        "answer": "Las suturas son de pago directo, sin seguro; le decimos el precio antes de cerrar la herida."
       }
     ],
     "faqsEn": [
@@ -784,42 +784,42 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Yes, we treat cuts and wounds on a walk-in basis; the sooner, the lower the risk of infection."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Can I walk in if I got cut and need stitches?",
+        "answer": "Yes. If the cut needs stitches, come straight in from 9 AM to 9 PM. If it bleeds heavily or is very deep, go to the emergency room."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much are stitches without insurance?",
+        "answer": "Stitches are self-pay, no insurance needed; we tell you the price before closing the wound."
       }
     ]
   },
   "curacion-heridas": {
     "faqs": [
       {
-        "question": "¿Hacen cambios de vendaje y seguimiento?",
-        "answer": "Sí, limpiamos, curamos y cambiamos los vendajes, y damos seguimiento hasta que la herida cicatrice."
+        "question": "¿Me cambian el vendaje y revisan cómo va la herida?",
+        "answer": "Sí. En cada visita limpiamos la herida, ponemos vendaje nuevo y revisamos que vaya cerrando bien, hasta que sane."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para que me curen una herida?",
+        "answer": "No. Venga sin cita cualquier día entre 9 AM y 9 PM para la curación o el cambio de vendaje."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Puedo curarme una herida sin seguro?",
+        "answer": "Sí. Las curaciones se pagan directo, sin seguro médico, y le damos el precio antes."
       }
     ],
     "faqsEn": [
       {
-        "question": "Do you do dressing changes and follow-up?",
-        "answer": "Yes, we clean, treat and change the dressings, and follow up until the wound heals."
+        "question": "Will you change my dressing and check how the wound is doing?",
+        "answer": "Yes. At each visit we clean the wound, put on a fresh dressing and check that it's closing properly, until it heals."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment to have a wound treated?",
+        "answer": "No. Walk in any day between 9 AM and 9 PM for wound care or a dressing change."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Can I get wound care without insurance?",
+        "answer": "Yes. Wound care is self-pay, no health insurance needed, and we give you the price first."
       }
     ]
   },
@@ -830,12 +830,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Realizamos extracción de lunares, quistes y lipomas, entre otros procedimientos ambulatorios con anestesia local."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Hay que sacar cita para una cirugía menor?",
+        "answer": "Puede venir sin cita a la consulta de 9 AM a 9 PM; el médico revisa el caso y, si se puede, hace el procedimiento ese día."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta una cirugía menor sin seguro?",
+        "answer": "Las cirugías menores son de pago directo; no necesita seguro y le decimos el precio antes del procedimiento."
       }
     ],
     "faqsEn": [
@@ -844,12 +844,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "We perform removal of moles, cysts and lipomas, among other outpatient procedures with local anesthesia."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for a minor surgery?",
+        "answer": "You can walk in for the visit from 9 AM to 9 PM; the doctor reviews the case and, if possible, does the procedure that day."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is a minor surgery without insurance?",
+        "answer": "Minor surgeries are self-pay; you don't need insurance and we tell you the price before the procedure."
       }
     ]
   },
@@ -860,12 +860,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Se realiza con anestesia local para reducir las molestias y aliviar el dolor del absceso rápidamente."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Puedo ir sin cita para drenar un absceso?",
+        "answer": "Sí. Si tiene una bola roja, caliente y con dolor, venga sin cita de 9 AM a 9 PM para que el médico la revise."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta drenar un absceso sin seguro?",
+        "answer": "El drenaje de abscesos es de pago directo, sin seguro médico; el precio se lo damos antes."
       }
     ],
     "faqsEn": [
@@ -874,12 +874,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "It's done with local anesthesia to reduce discomfort and quickly relieve the abscess pain."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Can I walk in to have an abscess drained?",
+        "answer": "Yes. If you have a red, hot, painful lump, come in without an appointment from 9 AM to 9 PM so the doctor can check it."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is abscess drainage without insurance?",
+        "answer": "Abscess drainage is self-pay, no health insurance needed; we give you the price beforehand."
       }
     ]
   },
@@ -890,12 +890,12 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Con un procedimiento sencillo y anestesia local retiramos la porción encarnada para aliviar el dolor."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para una uña encarnada?",
+        "answer": "No. Venga sin cita cualquier día de 9 AM a 9 PM; si la uña tiene pus o le duele mucho, mejor no espere."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Cuánto cuesta tratar una uña encarnada sin seguro?",
+        "answer": "El tratamiento de la uña encarnada se paga directo, sin seguro, y le decimos el precio antes."
       }
     ],
     "faqsEn": [
@@ -904,50 +904,50 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "With a simple procedure and local anesthesia we remove the ingrown portion to relieve pain."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment for an ingrown toenail?",
+        "answer": "No. Walk in any day from 9 AM to 9 PM; if the nail has pus or hurts a lot, it's best not to wait."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "How much is ingrown toenail treatment without insurance?",
+        "answer": "Ingrown toenail treatment is self-pay, no insurance needed, and we tell you the price first."
       }
     ]
   },
   "farmacia": {
     "faqs": [
       {
-        "question": "¿Puedo comprar en la clínica los medicamentos que me recetaron?",
-        "answer": "Sí. La clínica tiene farmacia propia en el mismo local: al terminar tu consulta compras ahí mismo los medicamentos que te recetó nuestro equipo médico, sin ir a otra farmacia."
+        "question": "¿Puedo surtir mi receta en la misma clínica?",
+        "answer": "Sí. En la Fondren la farmacia está dentro de la clínica: cuando el médico le receta algo en la consulta, lo recoge al salir, sin pasar a otra farmacia."
       },
       {
-        "question": "¿Venden medicamentos con recetas de otros médicos?",
-        "answer": "No. La farmacia de la clínica vende solo los medicamentos que receta nuestro equipo médico en tu consulta; las recetas de otros médicos o clínicas no se atienden aquí."
+        "question": "¿Puedo traer una receta de otro doctor?",
+        "answer": "No. Nuestra farmacia surte únicamente lo que recetan los médicos de La Caridad durante su visita; recetas de otras clínicas o doctores no se aceptan."
       },
       {
-        "question": "¿Necesito cita previa?",
-        "answer": "No. Atendemos sin cita de lunes a domingo de 9 AM a 9 PM. También puedes llamarnos para reservar un horario."
+        "question": "¿Necesito cita para pasar por la farmacia?",
+        "answer": "La farmacia atiende a los pacientes que salen de consulta, y la consulta es sin cita, de 9 AM a 9 PM todos los días."
       },
       {
-        "question": "¿Atienden a pacientes sin seguro?",
-        "answer": "Sí. No necesitas seguro médico; manejamos precios accesibles y transparentes. Pregúntanos por el costo antes de tu visita."
+        "question": "¿Los medicamentos son caros si no tengo seguro?",
+        "answer": "No pedimos seguro: los medicamentos de nuestra farmacia se pagan directo y le decimos cuánto cuestan antes de entregárselos."
       }
     ],
     "faqsEn": [
       {
-        "question": "Can I buy the medicines I was prescribed at the clinic?",
-        "answer": "Yes. The clinic has its own pharmacy in the same building: after your visit you buy the medicines our medical team prescribed right there, without going to another pharmacy."
+        "question": "Can I fill my prescription at the clinic itself?",
+        "answer": "Yes. On Fondren the pharmacy is inside the clinic: when the doctor prescribes something during your visit, you pick it up on your way out, no other pharmacy needed."
       },
       {
-        "question": "Do you sell medicines on other doctors' prescriptions?",
-        "answer": "No. The clinic's pharmacy only sells the medicines our medical team prescribes during your visit; prescriptions from other doctors or clinics are not handled here."
+        "question": "Can I bring a prescription from another doctor?",
+        "answer": "No. Our pharmacy only fills what La Caridad's doctors prescribe during your visit; prescriptions from other clinics or doctors aren't accepted."
       },
       {
-        "question": "Do I need an appointment?",
-        "answer": "No. We welcome walk-ins Monday to Sunday from 9 AM to 9 PM. You can also call us to reserve a time."
+        "question": "Do I need an appointment to use the pharmacy?",
+        "answer": "The pharmacy serves patients coming out of their visit, and visits are walk-in, 9 AM to 9 PM every day."
       },
       {
-        "question": "Do you accept patients without insurance?",
-        "answer": "Yes. You don't need insurance; we offer affordable, transparent pricing. Ask us about the cost before your visit."
+        "question": "Are the medicines expensive without insurance?",
+        "answer": "We don't ask for insurance: medicines from our pharmacy are self-pay and we tell you what they cost before handing them over."
       }
     ]
   }
