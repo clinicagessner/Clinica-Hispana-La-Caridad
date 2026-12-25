@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
-## Tanda 126 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)  📨 ENVIADA 25/12/2026
+## Tanda 126 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-23
-- [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-23
-- [ ] https://www.chlacaridad.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-23
+- [x] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-23
+- [x] https://www.chlacaridad.com/promociones  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-25
 
 ## Tanda 129 — cambios del 2026-12-25 (FAQ de servicios con redacción propia)
 
@@ -50,6 +50,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services  — cambiada 2026-12-24
 - [ ] https://www.chlacaridad.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
 - [ ] https://www.chlacaridad.com/services/anticonceptivos  — cambiada 2026-12-24
+
+## Tanda 136 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)
+
+- [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-26
+- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-26
+- [ ] https://www.chlacaridad.com/promociones  — cambiada 2026-12-26
+- [ ] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-26
+- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-26
 
 ## Tanda 131
 
@@ -174,6 +182,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-20 | 10 | Tanda 123 |
 | 2026-12-21 | 5 | Tanda 124 |
 | 2026-12-24 | 10 | Tanda 125 |
+| 2026-12-25 | 10 | Tanda 126 |
 
 ## Historial (tandas pedidas)
 
