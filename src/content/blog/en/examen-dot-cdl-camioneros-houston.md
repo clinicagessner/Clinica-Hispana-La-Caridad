@@ -1,7 +1,7 @@
 ---
 slug: "examen-dot-cdl-camioneros-houston"
 title: "DOT Physical Exam Houston: Truck Driver Guide"
-description: "Complete guide to DOT physical exams for CDL license in Houston TX. Requirements, what to expect, cost, and where to get it done in Spanish. No appointment needed."
+description: "Guide to DOT physical exams for a CDL in Houston TX: requirements, what to expect, cost and where to get it done in Spanish. No appointment."
 date: "2026-04-11"
 dateModified: "2026-09-18"
 author: "Clínica Hispana La Caridad"

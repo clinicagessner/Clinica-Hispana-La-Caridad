@@ -15,7 +15,7 @@ const COPY = {
   es: {
     title: "Opiniones de Clínica La Caridad Houston | Reseñas Google",
     description:
-      "Lee las opiniones reales de pacientes de Clínica Hispana La Caridad en Houston, TX. Reseñas verificadas de Google sobre la atención en español, precios y tiempos de espera.",
+      "Opiniones reales de pacientes de Clínica Hispana La Caridad en Houston, TX: reseñas de Google sobre atención en español, precios y espera.",
     h1: "Opiniones de Clínica Hispana La Caridad en Houston",
     subtitle:
       "Lo que dicen nuestros pacientes en Google. Reseñas reales y verificadas, actualizadas automáticamente desde Google Maps.",

@@ -1,7 +1,7 @@
 ---
 slug: "vitamina-b12-beneficios-inyecciones-houston"
 title: "Vitamina B12: Beneficios, Síntomas de Deficiencia e Inyecciones"
-description: "Para qué sirve la vitamina B12, cómo reconocer una deficiencia y cuándo conviene la inyección. Prueba de B12 e inyecciones en español en Houston, sin cita y sin seguro."
+description: "Para qué sirve la vitamina B12, cómo reconocer una deficiencia y cuándo conviene la inyección. Prueba e inyecciones en Houston, sin cita."
 date: "2026-08-18"
 dateModified: "2026-09-18"
 author: "Clínica Hispana La Caridad"

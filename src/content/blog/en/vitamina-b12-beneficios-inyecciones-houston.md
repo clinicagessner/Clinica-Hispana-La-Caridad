@@ -1,7 +1,7 @@
 ---
 slug: "vitamina-b12-beneficios-inyecciones-houston"
 title: "Vitamin B12: Benefits, Deficiency Symptoms and Injections"
-description: "What vitamin B12 does, deficiency symptoms to watch for, and when a B12 shot beats pills. Same-day B12 testing and injections in Houston — walk in, no insurance needed."
+description: "What vitamin B12 does, deficiency symptoms and when a shot beats pills. Same-day B12 testing and injections in Houston, no insurance needed."
 date: "2026-08-18"
 dateModified: "2026-09-18"
 author: "Clínica Hispana La Caridad"

@@ -31,8 +31,8 @@ async function metadataBase({ params }: MetadataProps): Promise<Metadata> {
   return {
     title: t("title"),
     description: locale === "en"
-      ? "Medical services in Houston TX: family medicine, I-693 immigration exams (paused), lab tests, gynecology, ultrasound, DOT physicals and more. Walk-ins welcome, Spanish-speaking staff."
-      : "Servicios médicos en Houston TX: medicina familiar, exámenes I-693 (en pausa), laboratorio, ginecología, ultrasonido, examen DOT y más. Sin cita previa, atención en español.",
+      ? "Medical services in Houston TX: family medicine, lab tests, gynecology, ultrasound, DOT physicals and I-693 (paused). Walk-ins, Spanish spoken."
+      : "Servicios médicos en Houston TX: medicina familiar, laboratorio, ginecología, ultrasonido, examen DOT e I-693 (en pausa). Sin cita, en español.",
     alternates: {
       canonical: `${SITE_CONFIG.baseUrl}${localePath}/services`,
       languages: {
