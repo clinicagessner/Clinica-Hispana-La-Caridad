@@ -54,8 +54,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/salud-hombre  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/services/infecciones-urinarias  — cambiada 2026-12-25
 
-## Tanda 144 — cambios del 2026-12-25 (teléfono con formato en walk-in)
-
 ## Tanda 145
 
 - [ ] https://www.chlacaridad.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25 · rastreada 2026-08-19 · indexada · pedida 2026-11-30 · 6 impr.
