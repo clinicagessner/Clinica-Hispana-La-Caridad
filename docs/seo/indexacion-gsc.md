@@ -10,31 +10,28 @@ La misma cuenta ve además un dominio antiguo sin verificar, `sc-domain:clinical
 Proceso: **Inspección de URLs** → pegar la URL completa → **Solicitar indexación**. Cuota ~10 URLs/día por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 70 de 120 URLs del sitemap indexadas · 50 sin indexar (20 descubierta sin indexar · 19 desconocida · 9 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 70 de 120 URLs del sitemap indexadas · 50 sin indexar (20 descubierta sin indexar · 19 desconocida · 9 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 42 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
-## Tanda 126 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)
+## Tanda 126 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.chlacaridad.com/en/services/prueba-strep  — cambiada 2026-12-23
 - [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-23
-
-## Tanda 128 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
-
 - [ ] https://www.chlacaridad.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/en  — cambiada 2026-12-25
-
-## Tanda 129 — cambios del 2026-12-25 (FAQ de servicios con redacción propia)
-
 - [ ] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-25
+
+## Tanda 129 — cambios del 2026-12-25 (FAQ de servicios con redacción propia)
+
 - [ ] https://www.chlacaridad.com/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
