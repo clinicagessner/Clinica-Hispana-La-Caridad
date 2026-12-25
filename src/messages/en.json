@@ -57,7 +57,7 @@
     "included": "Included in this service",
     "backToServices": "Back to Services",
     "readyToSchedule": "Ready to schedule your appointment?",
-    "callOrVisit": "Call us now or visit us — no appointment needed",
+    "callOrVisit": "Call Clínica Hispana La Caridad or visit us — no appointment needed",
     "relatedServices": "Related Services",
     "faqTitle": "Frequently Asked Questions",
     "categoryEspecial": "Primary Service",
@@ -111,7 +111,7 @@
       "hoursWeekday": "Monday - Friday: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Saturday & Sunday: 9:00 AM - 9:00 PM",
       "email": "Email",
-      "footerNote": "We are located in the heart of Houston, with easy access and free parking."
+      "footerNote": "Find us on Fondren Rd, Houston, with easy access and free parking."
     }
   },
   "faq": {
@@ -160,7 +160,7 @@
     "call": "Call"
   },
   "footer": {
-    "tagline": "Your Hispanic clinic in Houston, TX: your health is our priority",
+    "tagline": "Clínica Hispana La Caridad: your health is our priority",
     "quickLinks": "Quick Links",
     "contactInfo": "Contact Information",
     "followUs": "Follow Us",
@@ -245,7 +245,7 @@
     "by": "By",
     "relatedPosts": "Related Articles",
     "ctaTitle": "Need medical attention?",
-    "ctaDescription": "We're here to help. Call now to schedule your appointment or visit our clinic without an appointment.",
+    "ctaDescription": "Clínica Hispana La Caridad can help today: call or visit Fondren Rd, Houston, no appointment.",
     "callNow": "Call now:",
     "relatedServices": "Related services"
   },
@@ -293,6 +293,6 @@
     "reviewedBy": "Reviewed by the medical team at Clínica Hispana La Caridad",
     "published": "Published",
     "updated": "Last reviewed:",
-    "disclaimer": "General health information. It does not replace a visit with a clinician; if you have symptoms, walk in or call the clinic."
+    "disclaimer": "Health information from Clínica Hispana La Caridad, not a diagnosis. Symptoms? Come to Fondren Rd, Houston or call."
   }
 }

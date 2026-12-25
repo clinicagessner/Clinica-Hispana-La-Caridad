@@ -111,7 +111,7 @@
       "hoursWeekday": "Lunes a Viernes: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Sábado y Domingo: 9:00 AM - 9:00 PM",
       "email": "Correo",
-      "footerNote": "Estamos ubicados en el corazón de Houston, con fácil acceso y estacionamiento gratuito."
+      "footerNote": "Nos encuentras en Fondren Rd, Houston, con fácil acceso y estacionamiento gratuito."
     }
   },
   "faq": {
@@ -160,7 +160,7 @@
     "call": "Llamar"
   },
   "footer": {
-    "tagline": "Su clínica hispana en Houston, TX: su salud es nuestra prioridad",
+    "tagline": "Clínica Hispana La Caridad: su salud es nuestra prioridad",
     "quickLinks": "Enlaces Rápidos",
     "contactInfo": "Información de Contacto",
     "followUs": "Síguenos",
@@ -233,7 +233,7 @@
   },
   "blog": {
     "title": "Blog de Salud",
-    "subtitle": "Consejos de salud, noticias y actualizaciones de nuestra clínica",
+    "subtitle": "Consejos de salud y novedades de Clínica Hispana La Caridad",
     "metaTitle": "Blog | Clínica Hispana La Caridad Houston",
     "metaDescription": "Consejos de salud, información médica y noticias de Clínica Hispana La Caridad en Houston, TX. Artículos en español sobre medicina familiar, prevención y bienestar.",
     "featured": "Destacado",
@@ -245,7 +245,7 @@
     "by": "Por",
     "relatedPosts": "Artículos Relacionados",
     "ctaTitle": "¿Necesita atención médica?",
-    "ctaDescription": "Estamos aquí para ayudarle. Llame ahora para agendar su cita o visite nuestra clínica sin cita previa.",
+    "ctaDescription": "Clínica Hispana La Caridad le ayuda hoy: llame o venga a Fondren Rd, Houston sin cita.",
     "callNow": "Llamar ahora:",
     "relatedServices": "Servicios relacionados"
   },
