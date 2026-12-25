@@ -11,186 +11,238 @@ type Props = {
 };
 
 const COPY = {
-  es: {
-    title: "Clínica Sin Cita Houston Abierta 9 AM-9 PM | Walk-In",
-    description:
-      "Clínica hispana abierta sin cita previa en Houston, todos los días de 9 AM a 9 PM. Atención en español, cerca de mí. Walk-in clinic en Fondren Rd.",
-    h1: "Clínica Hispana Sin Cita en Houston",
-    subtitle:
-      "Abierta los 7 días de la semana, 9 AM a 9 PM. Atención profesional en español, sin necesidad de cita previa.",
-    hoursHeading: "Horario walk-in",
-    hoursDays: ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"],
-    hoursLabel: "9:00 AM – 9:00 PM",
-    hoursNote: "Llegue en cualquier momento dentro del horario. No necesita cita.",
-    servicesHeading: "Servicios disponibles sin cita",
-    servicesIntro:
-      "Estos son los servicios que atendemos como walk-in para que llegue, sea atendido y salga con su plan de atención explicado en español:",
-    services: [
-      { name: "Alergias y síntomas estacionales", slug: "alergias" },
-      { name: "Gripe, tos y síntomas respiratorios", slug: "enfermedades-respiratorias" },
-      { name: "Análisis de sangre y laboratorio", slug: "examenes-sangre" },
-      { name: "Examen físico DOT (camioneros)", slug: "examen-dot" },
-      { name: "Examen físico general (trabajo, escuela, deportes)", slug: "examen-fisico-escolar" },
-      { name: "Vacunas", slug: "vacunas" },
-      { name: "Infecciones urinarias", slug: "infecciones-urinarias" },
-      { name: "Manejo de diabetes, presión y colesterol", slug: "condiciones-cronicas" },
+  "es": {
+    "title": "Clínica Sin Cita Houston Abierta 9 AM-9 PM | Walk-In",
+    "description": "Clínica hispana abierta sin cita previa en Houston, todos los días de 9 AM a 9 PM. Atención en español, cerca de mí. Walk-in clinic en Fondren Rd.",
+    "h1": "Clínica Hispana Sin Cita en Fondren Rd, Suroeste de Houston",
+    "subtitle": "La Caridad recibe pacientes por orden de llegada de 9 AM a 9 PM, de lunes a domingo. Consulta en español y sin trámites previos.",
+    "hoursHeading": "Horario walk-in",
+    "hoursDays": [
+      "Lunes",
+      "Martes",
+      "Miércoles",
+      "Jueves",
+      "Viernes",
+      "Sábado",
+      "Domingo"
     ],
-    servicesNote:
-      "Algunos exámenes especializados (como el examen de inmigración I-693, temporalmente pausado hasta nuevo aviso) recomendamos coordinarlos con anticipación llamando.",
-    howHeading: "¿Cómo funciona la visita walk-in?",
-    howSteps: [
-      "Llegue dentro del horario (9 AM a 9 PM, todos los días).",
-      "Regístrese en recepción con su identificación.",
-      "Lo evalúa el equipo médico y se realizan los análisis si es necesario.",
-      "Resultados de laboratorio rápidos y plan de tratamiento explicado en español.",
+    "hoursLabel": "9:00 AM – 9:00 PM",
+    "hoursNote": "Dentro de ese horario puede presentarse cuando le convenga; no se reserva turno.",
+    "servicesHeading": "Lo que resolvemos el mismo día",
+    "servicesIntro": "Para estas consultas basta con llegar a la clínica de Fondren Rd; se le atiende y se le explica el plan en español:",
+    "services": [
+      {
+        "name": "Rinitis, ronchas y alergias de temporada",
+        "slug": "alergias"
+      },
+      {
+        "name": "Resfriado, flu, tos y dolor de garganta",
+        "slug": "enfermedades-respiratorias"
+      },
+      {
+        "name": "Laboratorio: sangre, glucosa y colesterol",
+        "slug": "examenes-sangre"
+      },
+      {
+        "name": "Físico DOT para licencia comercial",
+        "slug": "examen-dot"
+      },
+      {
+        "name": "Físico para empleo, escuela o deporte",
+        "slug": "examen-fisico-escolar"
+      },
+      {
+        "name": "Vacuna de la influenza y refuerzo de tétanos",
+        "slug": "vacunas"
+      },
+      {
+        "name": "Ardor al orinar e infección de vías urinarias",
+        "slug": "infecciones-urinarias"
+      },
+      {
+        "name": "Seguimiento de azúcar, presión arterial y colesterol",
+        "slug": "condiciones-cronicas"
+      }
     ],
-    bringHeading: "Qué traer a su visita",
-    bringItems: [
-      "Identificación con foto (ID estatal, pasaporte o licencia)",
-      "Lista de medicamentos que toma actualmente",
-      "Récord de vacunas (si lo tiene)",
-      "Resultados médicos recientes (si tiene)",
+    "servicesNote": "Para estudios más especializados conviene llamar primero. El examen de inmigración I-693 está temporalmente pausado hasta nuevo aviso.",
+    "howHeading": "Paso a paso de su visita",
+    "howSteps": [
+      "Preséntese en la clínica entre las 9 AM y las 9 PM, cualquier día.",
+      "Entregue su identificación en recepción y diga el motivo de la consulta.",
+      "El equipo médico lo revisa; si hacen falta estudios, se toman en la misma visita.",
+      "Resultados de laboratorio rápidos y plan de tratamiento explicado en español."
     ],
-    bringNote:
-      "No necesita seguro médico para atenderse. Manejamos precios accesibles de pago directo.",
-    locationHeading: "Ubicación",
-    locationCta: "Cómo llegar",
-    callCta: "Llamar ahora",
-    finalCta: "Venga sin cita hoy mismo",
-    finalCtaText:
-      "Estamos abiertos ahora dentro del horario. Sin compromiso, sin papeleo previo, atención profesional en español.",
-    breadcrumbs: [
-      { name: "Inicio", path: "" },
-      { name: "Walk-in / Sin cita", path: "/walk-in" },
+    "bringHeading": "Conviene traer",
+    "bringItems": [
+      "Un documento con fotografía (licencia, pasaporte o ID del estado)",
+      "Los nombres y dosis de sus medicamentos",
+      "Su cartilla de vacunación, si la conserva",
+      "Estudios o análisis que le hayan hecho hace poco"
     ],
-    faqHeading: "Preguntas frecuentes sobre walk-in",
-    faqs: [
+    "bringNote": "El seguro médico no es requisito. El pago es directo y se le informa el precio de antemano.",
+    "locationHeading": "Ubicación",
+    "locationCta": "Cómo llegar",
+    "callCta": "Llamar ahora",
+    "finalCta": "Pase hoy por Fondren Rd",
+    "finalCtaText": "Sin reservar y sin llenar nada antes de llegar: lo atiende personal que habla español.",
+    "breadcrumbs": [
       {
-        question: "¿Necesito hacer cita previa?",
-        answer:
-          "No. Atendemos walk-in todos los días de 9 AM a 9 PM. Puede llegar en cualquier momento dentro del horario, sin cita.",
+        "name": "Inicio",
+        "path": ""
       },
       {
-        question: "¿Atienden a pacientes sin seguro médico?",
-        answer:
-          "Sí. No necesita seguro médico para atenderse con nosotros. Ofrecemos precios accesibles y transparentes de pago directo, y le informamos el costo antes de la consulta.",
-      },
-      {
-        question: "¿Atienden los domingos?",
-        answer:
-          "Sí. Estamos abiertos los 7 días de la semana, incluyendo sábados y domingos, de 9 AM a 9 PM.",
-      },
-      {
-        question: "¿En qué idioma me atenderán?",
-        answer:
-          "Toda nuestra atención es 100% en español. También atendemos en inglés si lo prefiere. El personal y el equipo médico son bilingües.",
-      },
-      {
-        question: "¿Atienden niños sin cita?",
-        answer:
-          "Sí, atendemos niños y adultos walk-in. Si requiere atención pediátrica especializada, le recomendamos llamar antes para confirmar disponibilidad del equipo médico.",
-      },
-      {
-        question: "¿Qué métodos de pago aceptan?",
-        answer:
-          "Aceptamos efectivo y tarjetas de crédito y débito. No necesita seguro médico: manejamos precios accesibles de pago directo.",
-      },
-      {
-        question: "¿Cuál es la dirección de la clínica?",
-        answer: `Estamos en ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Llame al ${CONTACT_INFO.phone} si necesita indicaciones.`,
-      },
+        "name": "Walk-in / Sin cita",
+        "path": "/walk-in"
+      }
     ],
+    "faqHeading": "Dudas comunes antes de venir",
+    "faqs": [
+      {
+        "question": "¿Tengo que agendar para que me vean?",
+        "answer": "No. La Caridad trabaja por llegada todos los días, de 9 AM a 9 PM; preséntese cuando pueda dentro de ese horario."
+      },
+      {
+        "question": "¿Qué pasa si no tengo seguro?",
+        "answer": "Se le atiende igual. El pago es directo, con precios accesibles, y antes de pasar a consulta le decimos cuánto cuesta."
+      },
+      {
+        "question": "¿Abren sábado y domingo?",
+        "answer": "Sí, el fin de semana tiene el mismo horario que entre semana: 9 AM a 9 PM."
+      },
+      {
+        "question": "¿Me van a atender en español?",
+        "answer": "Sí. Recepción y equipo médico hablan español e inglés, así que usted elige el idioma."
+      },
+      {
+        "question": "¿Puedo llevar a mi hijo sin cita?",
+        "answer": "Sí, atendemos niños y adultos walk-in. Si requiere atención pediátrica especializada, le recomendamos llamar antes para confirmar disponibilidad del equipo médico."
+      },
+      {
+        "question": "¿Cómo se paga la consulta?",
+        "answer": "Con efectivo o con tarjeta de crédito o débito. No hace falta seguro."
+      },
+      {
+        "question": "¿Dónde queda La Caridad?",
+        "answer": `Estamos en ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Llame al ${CONTACT_INFO.phone} si necesita indicaciones.`
+      }
+    ]
   },
-  en: {
-    title: "Walk-in Clinic Houston Open 9 AM-9 PM | No Appointment",
-    description:
-      "Hispanic walk-in clinic in Houston, open 7 days a week 9 AM - 9 PM. Spanish-speaking care near you, no appointment needed. Located on Fondren Rd.",
-    h1: "Walk-in Clinic in Houston (Spanish-speaking)",
-    subtitle:
-      "Open 7 days a week, 9 AM to 9 PM. Professional care in Spanish — no appointment required.",
-    hoursHeading: "Walk-in hours",
-    hoursDays: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-    hoursLabel: "9:00 AM – 9:00 PM",
-    hoursNote: "Come in any time within our hours. No appointment needed.",
-    servicesHeading: "Services available without appointment",
-    servicesIntro:
-      "These are the services we provide on a walk-in basis so you can come in, be seen, and leave with a clear care plan:",
-    services: [
-      { name: "Allergies and seasonal symptoms", slug: "alergias" },
-      { name: "Flu, cough and respiratory symptoms", slug: "enfermedades-respiratorias" },
-      { name: "Blood tests and laboratory", slug: "examenes-sangre" },
-      { name: "DOT physical (truck drivers)", slug: "examen-dot" },
-      { name: "General physical exam (work, school, sports)", slug: "examen-fisico-escolar" },
-      { name: "Vaccinations", slug: "vacunas" },
-      { name: "Urinary tract infections", slug: "infecciones-urinarias" },
-      { name: "Diabetes, blood pressure and cholesterol management", slug: "condiciones-cronicas" },
+  "en": {
+    "title": "Walk-in Clinic Houston Open 9 AM-9 PM | No Appointment",
+    "description": "Hispanic walk-in clinic in Houston, open 7 days a week 9 AM - 9 PM. Spanish-speaking care near you, no appointment needed. Located on Fondren Rd.",
+    "h1": "Hispanic Walk-in Clinic on Fondren Rd, Southwest Houston",
+    "subtitle": "La Caridad sees patients in order of arrival from 9 AM to 9 PM, Monday through Sunday. Visits in Spanish with no paperwork ahead of time.",
+    "hoursHeading": "Walk-in hours",
+    "hoursDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
     ],
-    servicesNote:
-      "For specialized exams (such as the I-693 immigration medical exam, temporarily paused until further notice) we recommend calling ahead.",
-    howHeading: "How a walk-in visit works",
-    howSteps: [
-      "Come in within our hours (9 AM to 9 PM, every day).",
-      "Sign in at the front desk with your ID.",
-      "Our medical team evaluates you and orders lab tests if needed.",
-      "Fast lab results and a care plan explained to you.",
+    "hoursLabel": "9:00 AM – 9:00 PM",
+    "hoursNote": "Within those hours you may show up whenever suits you; turns aren't reserved.",
+    "servicesHeading": "What we take care of the same day",
+    "servicesIntro": "For these visits you only need to arrive at the Fondren Rd clinic; you are seen and the plan is explained to you:",
+    "services": [
+      {
+        "name": "Rhinitis, hives and seasonal allergies",
+        "slug": "alergias"
+      },
+      {
+        "name": "Cold, flu, cough and sore throat",
+        "slug": "enfermedades-respiratorias"
+      },
+      {
+        "name": "Lab work: blood, glucose and cholesterol",
+        "slug": "examenes-sangre"
+      },
+      {
+        "name": "DOT physical for a commercial license",
+        "slug": "examen-dot"
+      },
+      {
+        "name": "Physicals for a job, school or sports",
+        "slug": "examen-fisico-escolar"
+      },
+      {
+        "name": "Influenza vaccine and tetanus booster",
+        "slug": "vacunas"
+      },
+      {
+        "name": "Burning urination and urinary tract infection",
+        "slug": "infecciones-urinarias"
+      },
+      {
+        "name": "Follow-up of sugar, blood pressure and cholesterol",
+        "slug": "condiciones-cronicas"
+      }
     ],
-    bringHeading: "What to bring",
-    bringItems: [
-      "Photo ID (state ID, passport or driver's license)",
-      "List of current medications",
-      "Vaccination record (if you have one)",
-      "Any recent medical test results",
+    "servicesNote": "For more specialized studies it's best to call first. The I-693 immigration medical exam is temporarily paused until further notice.",
+    "howHeading": "Your visit, step by step",
+    "howSteps": [
+      "Arrive at the clinic between 9 AM and 9 PM, any day.",
+      "Hand your ID to the front desk and say why you came.",
+      "The medical team examines you; if studies are needed, they're taken during the same visit.",
+      "Fast lab results and a care plan explained to you."
     ],
-    bringNote:
-      "No insurance needed to be seen. We offer affordable self-pay pricing.",
-    locationHeading: "Location",
-    locationCta: "Get directions",
-    callCta: "Call now",
-    finalCta: "Come in today — no appointment",
-    finalCtaText:
-      "We are open now within our hours. No paperwork required in advance, professional Spanish-speaking care.",
-    breadcrumbs: [
-      { name: "Home", path: "" },
-      { name: "Walk-in / No Appointment", path: "/walk-in" },
+    "bringHeading": "Good to bring",
+    "bringItems": [
+      "A document with your photo (license, passport or state ID)",
+      "The names and doses of your medications",
+      "Your immunization card, if you still have it",
+      "Studies or tests you've had done lately"
     ],
-    faqHeading: "Walk-in clinic FAQs",
-    faqs: [
+    "bringNote": "Health insurance isn't a requirement. Payment is direct and you're told the price beforehand.",
+    "locationHeading": "Location",
+    "locationCta": "Get directions",
+    "callCta": "Call now",
+    "finalCta": "Stop by Fondren Rd today",
+    "finalCtaText": "No booking and nothing to fill out before arriving: Spanish-speaking staff takes care of you.",
+    "breadcrumbs": [
       {
-        question: "Do I need an appointment?",
-        answer:
-          "No. We accept walk-ins every day from 9 AM to 9 PM. Come in any time within our hours, no appointment needed.",
+        "name": "Home",
+        "path": ""
       },
       {
-        question: "Do you see patients without insurance?",
-        answer:
-          "Yes. You don't need health insurance to be seen with us. We offer affordable, transparent self-pay pricing and tell you the cost before your visit.",
-      },
-      {
-        question: "Are you open on Sundays?",
-        answer:
-          "Yes. We are open 7 days a week including Saturdays and Sundays, from 9 AM to 9 PM.",
-      },
-      {
-        question: "What language will I be treated in?",
-        answer:
-          "Our care is fully bilingual. Staff and physicians speak both Spanish and English.",
-      },
-      {
-        question: "Do you see children as walk-ins?",
-        answer:
-          "Yes, we see both children and adults on a walk-in basis. For specialized pediatric care, we recommend calling ahead to confirm physician availability.",
-      },
-      {
-        question: "What payment methods do you accept?",
-        answer:
-          "We accept cash and credit and debit cards. No insurance needed — we offer affordable self-pay pricing.",
-      },
-      {
-        question: "What is your address?",
-        answer: `We are located at ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Call ${CONTACT_INFO.phone} if you need directions.`,
-      },
+        "name": "Walk-in / No Appointment",
+        "path": "/walk-in"
+      }
     ],
-  },
+    "faqHeading": "Common questions before you come",
+    "faqs": [
+      {
+        "question": "Do I have to schedule to be seen?",
+        "answer": "No. La Caridad works on arrival every day, 9 AM to 9 PM; show up whenever you can within those hours."
+      },
+      {
+        "question": "What if I don't have insurance?",
+        "answer": "You're seen all the same. Payment is direct, with affordable prices, and we tell you the cost before the visit."
+      },
+      {
+        "question": "Are you open Saturday and Sunday?",
+        "answer": "Yes, weekends have the same hours as weekdays: 9 AM to 9 PM."
+      },
+      {
+        "question": "Will I be seen in Spanish?",
+        "answer": "Yes. Front desk and medical team speak Spanish and English, so you choose the language."
+      },
+      {
+        "question": "Can I bring my child without an appointment?",
+        "answer": "Yes, we see children and adults as walk-ins. For specialized pediatric care, please call ahead to confirm the medical team's availability."
+      },
+      {
+        "question": "How do I pay for the visit?",
+        "answer": "With cash or a credit or debit card. Insurance isn't needed."
+      },
+      {
+        "question": "Where is La Caridad?",
+        "answer": `We are located at ${CONTACT_INFO.address}, ${CONTACT_INFO.city} ${CONTACT_INFO.state} ${CONTACT_INFO.zip}. Call ${CONTACT_INFO.phone} if you need directions.`
+      }
+    ]
+  }
 } as const;
 
 async function metadataBase({ params }: Props): Promise<Metadata> {
