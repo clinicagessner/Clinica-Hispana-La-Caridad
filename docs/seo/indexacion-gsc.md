@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 129 — cambios del 2026-12-25 (FAQ de servicios con redacción propia)  📨 ENVIADA 26/12/2026
+## Tanda 129 — cambios del 2026-12-25 (FAQ de servicios con redacción propia)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.chlacaridad.com/services/alergias  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/walk-in  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/en/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/services/alergias  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/services/alergias  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/services/examen-fisico-escolar  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/en/walk-in  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/walk-in  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/en/blog/bienvenidos-clinica-hispana-la-caridad  — cambiada 2026-12-24
 
 ## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
@@ -188,6 +188,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-21 | 5 | Tanda 124 |
 | 2026-12-24 | 10 | Tanda 125 |
 | 2026-12-25 | 10 | Tanda 126 |
+| 2026-12-26 | 10 | Tanda 129 |
 
 ## Historial (tandas pedidas)
 
