@@ -102,7 +102,7 @@ export function PromotionsCarousel({
         type="button"
         onClick={scrollPrev}
         aria-label={t("prev")}
-        className="absolute left-0 top-1/3 z-10 hidden size-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
+        className="absolute left-0 top-1/3 z-10 hidden size-10 -translate-x-3 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
       >
         <ChevronLeft className="size-5" />
       </button>
@@ -110,7 +110,7 @@ export function PromotionsCarousel({
         type="button"
         onClick={scrollNext}
         aria-label={t("next")}
-        className="absolute right-0 top-1/3 z-10 hidden size-10 translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
+        className="absolute right-0 top-1/3 z-10 hidden size-10 translate-x-3 -translate-y-1/2 items-center justify-center rounded-full bg-blue-primary text-white shadow-lg transition-all duration-300 hover:bg-blue-dark md:flex"
       >
         <ChevronRight className="size-5" />
       </button>
