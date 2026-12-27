@@ -28,6 +28,9 @@ export function PromotionsGrid({ promotions, formHref }: PromotionsGridProps) {
         "",
         window.location.pathname + window.location.search
       );
+      // El efecto sincroniza con la URL, que es un sistema externo: es el caso
+      // que la propia regla describe como legítimo, pero no lo detecta.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setActive(found);
     }
   }, [promotions]);
