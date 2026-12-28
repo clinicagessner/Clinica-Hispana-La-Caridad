@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 27/12/2026
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.chlacaridad.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/services  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/services/anticonceptivos  — cambiada 2026-12-24
-- [ ] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-26
-- [ ] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-26
-- [ ] https://www.chlacaridad.com/promociones  — cambiada 2026-12-26
-- [ ] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-26
-- [ ] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-26
+- [x] https://www.chlacaridad.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/services  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/services/anticonceptivos  — cambiada 2026-12-24
+- [x] https://www.chlacaridad.com/en/services/prueba-tuberculosis  — cambiada 2026-12-26
+- [x] https://www.chlacaridad.com/en/services/tiroides  — cambiada 2026-12-26
+- [x] https://www.chlacaridad.com/promociones  — cambiada 2026-12-26
+- [x] https://www.chlacaridad.com/services/condiciones-cronicas  — cambiada 2026-12-26
+- [x] https://www.chlacaridad.com/services/tiroides  — cambiada 2026-12-26
 
 ## Tanda 137 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
 
@@ -175,6 +175,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-24 | 10 | Tanda 125 |
 | 2026-12-25 | 10 | Tanda 126 |
 | 2026-12-26 | 10 | Tanda 129 |
+| 2026-12-27 | 10 | Tanda 130 |
 
 ## Historial (tandas pedidas)
 
