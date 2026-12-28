@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Montserrat, Roboto_Condensed } from "next/font/google";
+import localFont from "next/font/local";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
@@ -17,18 +17,63 @@ import { getGooglePlaceData } from "@/lib/google-places";
 import "../globals.css";
 import { ConversionEvents } from "@/components/tracking/conversion-events";
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+// Fuentes alojadas en el repositorio (src/fonts, licencia SIL OFL): la compilación no
+// depende de Google Fonts. Son los archivos variables del subconjunto latino que servía
+// Google; next/font exige valores literales, por eso el rango Unicode se repite.
+// Las fuentes provisionales ("… Fallback") están en globals.css: las medidas que calcula
+// next/font/local son otras y provocarían saltos al cargar.
+
+const montserrat = localFont({
+  src: "../../fonts/montserrat-latin-variable.woff2",
+  weight: "500 800",
+  style: "normal",
   variable: "--font-montserrat",
   display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+  fallback: ["Montserrat Fallback"],
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    },
+  ],
 });
 
-const robotoCondensed = Roboto_Condensed({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+// Roboto Condensed se publica con 400, 500 y 700, sin 600. Se declaran los tres pesos
+// por separado sobre el mismo archivo, como hacía Google: con un rango "400 700", el
+// texto en 600 (font-semibold) pasaría de pintarse en 700 a pintarse en 600.
+const robotoCondensed = localFont({
+  src: [
+    {
+      path: "../../fonts/roboto-condensed-latin-variable.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/roboto-condensed-latin-variable.woff2",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/roboto-condensed-latin-variable.woff2",
+      weight: "700",
+      style: "normal",
+    },
+  ],
   variable: "--font-roboto-condensed",
   display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+  fallback: ["Roboto Condensed Fallback"],
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    },
+  ],
 });
 
 type Props = {
