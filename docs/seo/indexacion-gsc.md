@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 137 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 28/12/2026
+## Tanda 137 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.chlacaridad.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/services/salud-hombre  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com/services/infecciones-urinarias  — cambiada 2026-12-25
-- [ ] https://www.chlacaridad.com  — cambiada 2026-12-27 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 8542 impr.
-- [ ] https://www.chlacaridad.com/opiniones  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-11-24 · 636 impr.
-- [ ] https://www.chlacaridad.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-30 · 179 impr.
-- [ ] https://www.chlacaridad.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-28 · 110 impr.
-- [ ] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · pedida 2026-12-20 · 50 impr.
-- [ ] https://www.chlacaridad.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-12-03 · 47 impr.
-- [ ] https://www.chlacaridad.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-30 · 22 impr.
+- [x] https://www.chlacaridad.com/en/services  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/services/salud-hombre  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com/services/infecciones-urinarias  — cambiada 2026-12-25
+- [x] https://www.chlacaridad.com  — cambiada 2026-12-27 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 8542 impr.
+- [x] https://www.chlacaridad.com/opiniones  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-11-24 · 636 impr.
+- [x] https://www.chlacaridad.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-30 · 179 impr.
+- [x] https://www.chlacaridad.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-28 · 110 impr.
+- [x] https://www.chlacaridad.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · pedida 2026-12-20 · 50 impr.
+- [x] https://www.chlacaridad.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-12-03 · 47 impr.
+- [x] https://www.chlacaridad.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-30 · 22 impr.
 
 ## Tanda 138
 
@@ -162,6 +162,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-25 | 10 | Tanda 126 |
 | 2026-12-26 | 10 | Tanda 129 |
 | 2026-12-27 | 10 | Tanda 130 |
+| 2026-12-28 | 10 | Tanda 137 |
 
 ## Historial (tandas pedidas)
 
