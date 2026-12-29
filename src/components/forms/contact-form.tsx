@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useForm } from "react-hook-form";
+import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useTranslations } from "next-intl";
 import { CircleNotch, CheckCircle, XCircle } from "@phosphor-icons/react/dist/ssr";
@@ -29,6 +29,7 @@ export function ContactForm() {
     handleSubmit,
     setValue,
     reset,
+    control,
     formState: { errors },
   } = useForm<ContactFormData>({
     resolver: zodResolver(contactFormSchema),
@@ -40,6 +41,9 @@ export function ContactForm() {
       mensaje: "",
     },
   });
+
+  // El desplegable es controlado: así reset() también lo devuelve a su texto inicial.
+  const servicio = useWatch({ control, name: "servicio" });
 
   const onSubmit = async (data: ContactFormData) => {
     setStatus("loading");
@@ -135,7 +139,10 @@ export function ContactForm() {
         <Label htmlFor="servicio">
           {t("service")} <span className="text-destructive">*</span>
         </Label>
-        <Select onValueChange={(value: string) => setValue("servicio", value)}>
+        <Select
+          value={servicio}
+          onValueChange={(value: string) => setValue("servicio", value)}
+        >
           <SelectTrigger
             id="servicio"
             aria-invalid={!!errors.servicio}
