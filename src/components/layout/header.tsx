@@ -132,11 +132,7 @@ export function Header() {
                 "after:bg-red-accent after:transition-all after:duration-300",
                 "hover:after:w-full"
               );
-              return link.href.startsWith("/#") ? (
-                <a key={link.href} href={link.href} className={cls}>
-                  {t(link.labelKey)}
-                </a>
-              ) : (
+              return (
                 <Link key={link.href} href={link.href} className={cls}>
                   {t(link.labelKey)}
                 </Link>
@@ -226,17 +222,10 @@ export function Header() {
                       const cls = "py-3 px-4 rounded-lg text-slate-dark font-medium hover:bg-cyan-bg hover:text-blue-primary flex items-center gap-3 transition-colors";
                       return (
                         <li key={link.href}>
-                          {link.href.startsWith("/#") ? (
-                            <a href={link.href} onClick={closeSheet} className={cls}>
-                              <Icon className="size-5 shrink-0" aria-hidden="true" />
-                              <span>{t(link.labelKey)}</span>
-                            </a>
-                          ) : (
-                            <Link href={link.href} onClick={closeSheet} className={cls}>
-                              <Icon className="size-5 shrink-0" aria-hidden="true" />
-                              <span>{t(link.labelKey)}</span>
-                            </Link>
-                          )}
+                          <Link href={link.href} onClick={closeSheet} className={cls}>
+                            <Icon className="size-5 shrink-0" aria-hidden="true" />
+                            <span>{t(link.labelKey)}</span>
+                          </Link>
                         </li>
                       );
                     })}
