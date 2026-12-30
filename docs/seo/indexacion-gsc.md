@@ -19,6 +19,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 138  📨 ENVIADA 30/12/2026
 
+- [ ] https://www.chlacaridad.com/blog/hemorroides-sangrado-dolor-al-ir-al-bano  — post nuevo 2026-12-30 (blog semanal)
+- [ ] https://www.chlacaridad.com/en/blog/hemorroides-sangrado-dolor-al-ir-al-bano  — post nuevo 2026-12-30 (blog semanal)
 - [ ] https://www.chlacaridad.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-21 · 9 impr.
 - [ ] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-20 · 9 impr.
 - [ ] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-12-14 · 0 impr.
@@ -27,8 +29,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-17 · 0 impr.
 - [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-17 · 0 impr.
+## Tanda 143 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-30
+- [ ] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-12-30
 
 ## Tanda 139
 
