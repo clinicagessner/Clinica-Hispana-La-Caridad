@@ -99,6 +99,7 @@
       "servicePlaceholder": "Seleccione un servicio",
       "message": "Mensaje (opcional)",
       "messagePlaceholder": "¿En qué podemos ayudarle?",
+      "sensitiveNote": "No comparta información médica delicada aquí. Para temas de salud específicos, llámenos al (832) 925-8135.",
       "submit": "Enviar Mensaje",
       "submitting": "Enviando...",
       "success": "¡Mensaje enviado! Nos comunicaremos pronto.",
