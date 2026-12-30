@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 138  📨 ENVIADA 30/12/2026
+## Tanda 138  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.chlacaridad.com/blog/hemorroides-sangrado-dolor-al-ir-al-bano  — post nuevo 2026-12-30 (blog semanal)
-- [ ] https://www.chlacaridad.com/en/blog/hemorroides-sangrado-dolor-al-ir-al-bano  — post nuevo 2026-12-30 (blog semanal)
-- [ ] https://www.chlacaridad.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-21 · 9 impr.
-- [ ] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-20 · 9 impr.
-- [ ] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-17 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.chlacaridad.com/blog/hemorroides-sangrado-dolor-al-ir-al-bano  — post nuevo 2026-12-30 (blog semanal)
+- [x] https://www.chlacaridad.com/en/blog/hemorroides-sangrado-dolor-al-ir-al-bano  — post nuevo 2026-12-30 (blog semanal)
+- [x] https://www.chlacaridad.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-21 · 9 impr.
+- [x] https://www.chlacaridad.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-20 · 9 impr.
+- [x] https://www.chlacaridad.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-12 · rastreada sin indexar · pedida 2026-12-14 · 0 impr.
+- [x] https://www.chlacaridad.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.chlacaridad.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-17 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
+- [x] https://www.chlacaridad.com/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
 ## Tanda 143 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)
 
 - [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-30
@@ -152,6 +152,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-26 | 10 | Tanda 129 |
 | 2026-12-27 | 10 | Tanda 130 |
 | 2026-12-28 | 10 | Tanda 137 |
+| 2026-12-30 | 10 | Tanda 138 |
 
 ## Historial (tandas pedidas)
 
