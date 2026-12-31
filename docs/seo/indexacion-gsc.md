@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 144 — cambios del 2026-12-31 (chequeo de mujer de $79 en la guía del Papanicolau (análisis diario))  📨 ENVIADA 31/12/2026
+## Tanda 144 — cambios del 2026-12-31 (chequeo de mujer de $79 en la guía del Papanicolau (análisis diario))  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.chlacaridad.com/blog/examen-papanicolau-cerca-de-mi-houston  — cambiada 2026-12-31
-- [ ] https://www.chlacaridad.com/en/blog/examen-papanicolau-cerca-de-mi-houston  — cambiada 2026-12-31
-- [ ] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-30
-- [ ] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-12-30
-- [ ] https://www.chlacaridad.com  — cambiada 2026-12-30 · rastreada 2026-12-30 · indexada · pedida 2026-12-28 · 2745 impr.
-- [ ] https://www.chlacaridad.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/prueba-strep  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
+- [x] https://www.chlacaridad.com/blog/examen-papanicolau-cerca-de-mi-houston  — cambiada 2026-12-31
+- [x] https://www.chlacaridad.com/en/blog/examen-papanicolau-cerca-de-mi-houston  — cambiada 2026-12-31
+- [x] https://www.chlacaridad.com/services/farmacia  — cambiada 2026-12-30
+- [x] https://www.chlacaridad.com/services/ginecologia  — cambiada 2026-12-30
+- [x] https://www.chlacaridad.com  — cambiada 2026-12-30 · rastreada 2026-12-30 · indexada · pedida 2026-12-28 · 2745 impr.
+- [x] https://www.chlacaridad.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-07-20 · rastreada sin indexar · pedida 2026-12-14 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-strep  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [x] https://www.chlacaridad.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [x] https://www.chlacaridad.com/services/sueros-vitaminados  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.chlacaridad.com/services/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-20 · 0 impr.
 
 ## Tanda 145
 
@@ -140,6 +140,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-27 | 10 | Tanda 130 |
 | 2026-12-28 | 10 | Tanda 137 |
 | 2026-12-30 | 10 | Tanda 138 |
+| 2026-12-31 | 10 | Tanda 144 |
 
 ## Historial (tandas pedidas)
 
