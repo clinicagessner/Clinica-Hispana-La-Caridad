@@ -4,7 +4,7 @@ title: "Examen de Papanicolau Cerca de Mí en Houston | Guía"
 metaTitle: "Papanicolau Cerca de Mí en Houston: Sin Cita y en Español"
 description: "Examen de Papanicolau en Houston sin cita, con o sin seguro, de lunes a domingo de 9 a 9. Cuándo hacerlo, cómo prepararte y qué significan los resultados."
 date: "2026-08-28"
-dateModified: "2026-11-02"
+dateModified: "2026-12-31"
 author: "Clínica Hispana La Caridad"
 image: "/images/services/ginecologia.webp"
 featured: false
@@ -72,4 +72,4 @@ La mayoría de los cambios en el cuello uterino los causa el virus del papiloma 
 
 ## Dónde hacérselo en Houston
 
-En Clínica Hispana La Caridad el Papanicolau forma parte de la consulta de [ginecología](/services/ginecologia), sin cita previa y de lunes a domingo de 9 de la mañana a 9 de la noche. Si hace falta ver el útero o los ovarios, el [ultrasonido pélvico](/services/ultrasonido) se hace en la misma visita. En [promociones](/promociones) está el chequeo completo de la mujer con ultrasonido por $179.
+En Clínica Hispana La Caridad el Papanicolau forma parte de la consulta de [ginecología](/services/ginecologia), sin cita previa y de lunes a domingo de 9 de la mañana a 9 de la noche. Si hace falta ver el útero o los ovarios, el [ultrasonido pélvico](/services/ultrasonido) se hace en la misma visita. Si solo vienes por el Papanicolau, el chequeo de mujer de $79 lo incluye junto con la consulta ginecológica gratis, un examen de orina y la orden para mamografía; en [promociones](/promociones) también está el chequeo completo de la mujer con ultrasonido por $179.

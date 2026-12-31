@@ -4,7 +4,7 @@ title: "Pap Smear Near Me in Houston: Spanish-Speaking Guide"
 metaTitle: "Pap Smear (Papanicolau) Near Me in Houston, in Spanish"
 description: "Where to get a Pap smear near you in Houston — walk in, no insurance needed. When to get it, how to prepare, how long it takes and what the results mean."
 date: "2026-08-28"
-dateModified: "2026-11-02"
+dateModified: "2026-12-31"
 author: "Clínica Hispana La Caridad"
 image: "/images/services/ginecologia.webp"
 featured: false
@@ -71,4 +71,4 @@ Most cervical changes are caused by human papillomavirus. It is a very common in
 
 ## Where to have it done in Houston
 
-At Clínica Hispana La Caridad the Pap smear is part of the [gynecology](/services/ginecologia) visit, walk-in and Monday through Sunday from 9 AM to 9 PM. If the uterus or ovaries need to be seen, the [pelvic ultrasound](/services/ultrasonido) is done in the same visit. [Promotions](/promociones) include the complete women's check-up with ultrasound for $179.
+At Clínica Hispana La Caridad the Pap smear is part of the [gynecology](/services/ginecologia) visit, walk-in and Monday through Sunday from 9 AM to 9 PM. If the uterus or ovaries need to be seen, the [pelvic ultrasound](/services/ultrasonido) is done in the same visit. If the Pap smear is all you need, the $79 women's check-up covers it along with a free gynecological consultation, a urine test and a mammogram order; [promotions](/promociones) also list the complete women's check-up with ultrasound for $179.
