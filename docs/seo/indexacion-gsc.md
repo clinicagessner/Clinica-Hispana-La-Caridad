@@ -17,18 +17,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 23 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 145  📨 ENVIADA 01/01/2027
+## Tanda 145  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
 
-- [ ] https://www.chlacaridad.com  — cambiada 2027-01-01 · rastreada 2026-12-30 · indexada · pedida 2026-12-31 · 2745 impr.
-- [ ] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
-- [ ] https://www.chlacaridad.com/en  — cambiada 2027-01-01 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 894 impr.
-- [ ] https://www.chlacaridad.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 62 impr.
-- [ ] https://www.chlacaridad.com/en/opiniones  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-11-24 · 49 impr.
-- [ ] https://www.chlacaridad.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-14 · 11 impr.
-- [ ] https://www.chlacaridad.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-24 · 9 impr.
-- [ ] https://www.chlacaridad.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 6 impr.
-- [ ] https://www.chlacaridad.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-26 · 1 impr.
+- [x] https://www.chlacaridad.com  — cambiada 2027-01-01 · rastreada 2026-12-30 · indexada · pedida 2026-12-31 · 2745 impr.
+- [x] https://www.chlacaridad.com/services/unas-encarnadas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.chlacaridad.com/services/vacunas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-20 · 0 impr.
+- [x] https://www.chlacaridad.com/en  — cambiada 2027-01-01 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 894 impr.
+- [x] https://www.chlacaridad.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 62 impr.
+- [x] https://www.chlacaridad.com/en/opiniones  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-11-24 · 49 impr.
+- [x] https://www.chlacaridad.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-14 · 11 impr.
+- [x] https://www.chlacaridad.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-24 · 9 impr.
+- [x] https://www.chlacaridad.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 6 impr.
+- [x] https://www.chlacaridad.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-26 · 1 impr.
 
 ## Tanda 146
 
@@ -132,6 +132,7 @@ No es por impresiones de página sino **por demanda medida en las consultas**: u
 | 2026-12-28 | 10 | Tanda 137 |
 | 2026-12-30 | 10 | Tanda 138 |
 | 2026-12-31 | 10 | Tanda 144 |
+| 2027-01-01 | 10 | Tanda 145 |
 
 ## Historial (tandas pedidas)
 
