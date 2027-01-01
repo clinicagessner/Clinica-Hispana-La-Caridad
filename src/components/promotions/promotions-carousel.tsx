@@ -121,7 +121,7 @@ export function PromotionsCarousel({
       </p>
 
       {/* Dots */}
-      <div className="mt-4 flex items-center justify-center gap-2">
+      <div className="mt-4 flex items-center justify-center gap-2 max-[360px]:gap-0">
         {scrollSnaps.map((_, index) => (
           <button
             key={index}
